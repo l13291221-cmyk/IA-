@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "The stock market can teach patience in a surprising way: sometimes, doing nothing is part of the process.",
+   "img": "intro",
+   "caption": true,
+   "after": "L276.jpg"
+  },
+  {
+   "say": "A stock represents a small ownership share in a company. Its market price can change as people respond to new information and expectations.",
+   "img": "49_s0.jpg"
+  },
+  {
+   "say": "Those changes can feel personal, especially when prices fall. But a short-term move alone does not explain a company’s long-term direction.",
+   "img": "L178.jpg"
+  },
+  {
+   "say": "Patience means slowing down before reacting. It gives you time to learn what changed and whether your reasons for investing still make sense.",
+   "img": "L189.jpg"
+  },
+  {
+   "say": "The market cannot guarantee a result, and patience cannot remove risk. But learning to pause can help you make more thoughtful decisions.",
+   "img": "L026.jpg"
+  },
+  {
+   "say": "Follow for part 412: how to read crypto news without panicking. Not financial advice.",
+   "img": "L253.jpg"
+  }
+ ],
+ "it": [
+  "Il mercato azionario può insegnarti ad avere pazienza in modo sorprendente: a volte, non fare niente fa parte del processo.",
+  "Un’azione rappresenta una piccola quota di proprietà di un’azienda. Il suo prezzo di mercato può cambiare in base a come le persone reagiscono alle nuove informazioni e alle aspettative.",
+  "Questi cambiamenti possono sembrarti personali, soprattutto quando i prezzi scendono. Ma un movimento di breve termine, da solo, non spiega la direzione di un’azienda nel lungo periodo.",
+  "Avere pazienza significa fermarti un attimo prima di reagire. Ti dà il tempo di capire cosa è cambiato e se i motivi per cui hai investito hanno ancora senso.",
+  "Il mercato non può garantire un risultato e la pazienza non elimina i rischi. Ma imparare a fermarti un attimo può aiutarti a prendere decisioni più ponderate.",
+  "Segui per la parte 412: come leggere le notizie crypto senza farti prendere dal panico. Non è un consiglio finanziario."
+ ]
+}

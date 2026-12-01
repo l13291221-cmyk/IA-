@@ -1,16 +1,8 @@
 {
- "next_part": 411,
+ "next_part": 412,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "374": [
-   "06_s6",
-   "31_s5",
-   "374_s0",
-   "40_s5",
-   "L189",
-   "L244"
-  ],
   "375": [
    "194_s0",
    "276_s0",
@@ -323,6 +315,14 @@
    "L135",
    "L143",
    "L185"
+  ],
+  "411": [
+   "49_s0",
+   "L026",
+   "L178",
+   "L189",
+   "L253",
+   "L276"
   ]
  },
  "topics_done": [
@@ -345,7 +345,8 @@
   "how dividends can pay your bills one day",
   "the most common mistakes after a big crypto win",
   "why real estate is not always a safe bet",
-  "why your seed phrase is more important than your password"
+  "why your seed phrase is more important than your password",
+  "what the stock market teaches about patience"
  ],
  "made": [
   {
@@ -462,6 +463,11 @@
    "part": "410",
    "topic": "why your seed phrase is more important than your password",
    "date": "2026-11-04"
+  },
+  {
+   "part": "411",
+   "topic": "what the stock market teaches about patience",
+   "date": "2026-12-01"
   }
  ],
  "promo_angles_done": [
@@ -471,7 +477,6 @@
  ],
  "next_promo": 4,
  "order": [
-  "374",
   "375",
   "376",
   "377",
@@ -510,6 +515,7 @@
   "v003",
   "408",
   "409",
-  "410"
+  "410",
+  "411"
  ]
 }

@@ -8948,6 +8948,24 @@
   "topic_it": "Perché la tua seed phrase è più importante della tua password",
   "next_it": "cosa insegna il mercato azionario sulla pazienza"
  },
+ "411": {
+  "part": 411,
+  "promo": false,
+  "hook_en": "The stock market can teach patience in a surprising way: sometimes, doing nothing is part of the process.",
+  "hook_it": "Il mercato azionario può insegnarti ad avere pazienza in modo sorprendente: a volte, non fare niente fa parte del processo.",
+  "points_en": [
+   "A stock represents a small ownership share in a company. Its market price can change as people respond to new information and expectations.",
+   "Those changes can feel personal, especially when prices fall. But a short-term move alone does not explain a company’s long-term direction."
+  ],
+  "points_it": [
+   "Un’azione rappresenta una piccola quota di proprietà di un’azienda. Il suo prezzo di mercato può cambiare in base a come le persone reagiscono alle nuove informazioni e alle aspettative.",
+   "Questi cambiamenti possono sembrarti personali, soprattutto quando i prezzi scendono. Ma un movimento di breve termine, da solo, non spiega la direzione di un’azienda nel lungo periodo."
+  ],
+  "topic_en": "What the stock market teaches about patience",
+  "next_en": "how to read crypto news without panicking",
+  "topic_it": "Cosa insegna il mercato azionario sulla pazienza",
+  "next_it": "come leggere le notizie crypto senza farti prendere dal panico"
+ },
  "v001": {
   "part": 1,
   "promo": true,

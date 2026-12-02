@@ -9024,5 +9024,25 @@
   "next_en": null,
   "topic_it": "VcriptoV è uno strumento che guarda i mercati di crypto e oro 24/7",
   "next_it": null
+ },
+ "v004": {
+  "part": 4,
+  "promo": true,
+  "hook_en": "Markets can feel confusing. What if you could ask questions in plain English?",
+  "hook_it": "I mercati possono sembrare complicati. E se potessi fare domande in parole semplici?",
+  "points_en": [
+   "VcriptoV’s AI assistant answers questions about crypto, markets, and investing in many languages.",
+   "It can explain ideas, but it isn’t a financial advisor. You make your own decisions.",
+   "You can explore charts, price levels, alerts, articles, and a podcast on the VcriptoV website."
+  ],
+  "points_it": [
+   "L’assistente AI di VcriptoV risponde alle domande su crypto, mercati e investimenti in tante lingue.",
+   "Può spiegarti alcuni concetti, ma non è un consulente finanziario. Le decisioni le prendi tu.",
+   "Sul sito di VcriptoV puoi consultare grafici, livelli di prezzo, alert, articoli e un podcast."
+  ],
+  "topic_en": "Markets can feel confusing",
+  "next_en": null,
+  "topic_it": "I mercati possono sembrare complicati",
+  "next_it": null
  }
 }

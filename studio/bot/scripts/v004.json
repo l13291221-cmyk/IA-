@@ -1,0 +1,33 @@
+{
+ "en": [
+  {
+   "say": "Markets can feel confusing. What if you could ask questions in plain English?",
+   "img": "intro",
+   "caption": true,
+   "after": "p230_s0.jpg:flip"
+  },
+  {
+   "say": "VcriptoV’s AI assistant answers questions about crypto, markets, and investing in many languages.",
+   "img": "p010_s0.jpg:flip"
+  },
+  {
+   "say": "It can explain ideas, but it isn’t a financial advisor. You make your own decisions.",
+   "img": "L028.jpg"
+  },
+  {
+   "say": "You can explore charts, price levels, alerts, articles, and a podcast on the VcriptoV website.",
+   "img": "p100_s0.jpg:flip"
+  },
+  {
+   "say": "Start free at VcriptoV dot com. Link in bio. Not financial advice.",
+   "img": "02_s6.jpg:flip"
+  }
+ ],
+ "it": [
+  "I mercati possono sembrare complicati. E se potessi fare domande in parole semplici?",
+  "L’assistente AI di VcriptoV risponde alle domande su crypto, mercati e investimenti in tante lingue.",
+  "Può spiegarti alcuni concetti, ma non è un consulente finanziario. Le decisioni le prendi tu.",
+  "Sul sito di VcriptoV puoi consultare grafici, livelli di prezzo, alert, articoli e un podcast.",
+  "Inizia gratis su VcriptoV punto com. Link in bio. Non è un consiglio finanziario."
+ ]
+}

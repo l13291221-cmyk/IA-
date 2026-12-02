@@ -3,14 +3,6 @@
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "375": [
-   "194_s0",
-   "276_s0",
-   "375_s0",
-   "44_s5",
-   "L136",
-   "L139"
-  ],
   "376": [
    "376_s0",
    "42_s5",
@@ -323,6 +315,13 @@
    "L189",
    "L253",
    "L276"
+  ],
+  "v004": [
+   "02_s6",
+   "L028",
+   "p010_s0",
+   "p100_s0",
+   "p230_s0"
   ]
  },
  "topics_done": [
@@ -468,16 +467,21 @@
    "part": "411",
    "topic": "what the stock market teaches about patience",
    "date": "2026-12-01"
+  },
+  {
+   "part": "v004",
+   "topic": "VcriptoV: the AI assistant",
+   "date": "2026-12-02"
   }
  ],
  "promo_angles_done": [
   "what a VcriptoV alert looks like",
   "your money stays on your own exchange",
-  "start for free"
+  "start for free",
+  "the AI assistant"
  ],
- "next_promo": 4,
+ "next_promo": 5,
  "order": [
-  "375",
   "376",
   "377",
   "378",
@@ -516,6 +520,7 @@
   "408",
   "409",
   "410",
-  "411"
+  "411",
+  "v004"
  ]
 }

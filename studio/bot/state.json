@@ -1,16 +1,8 @@
 {
- "next_part": 412,
+ "next_part": 413,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "376": [
-   "376_s0",
-   "42_s5",
-   "L119",
-   "L191",
-   "L200",
-   "L239"
-  ],
   "377": [
    "18_s0",
    "377_s0",
@@ -322,6 +314,14 @@
    "p010_s0",
    "p100_s0",
    "p230_s0"
+  ],
+  "412": [
+   "130_s2",
+   "179_s0",
+   "62_s0",
+   "L164",
+   "L191",
+   "L262"
   ]
  },
  "topics_done": [
@@ -345,7 +345,8 @@
   "the most common mistakes after a big crypto win",
   "why real estate is not always a safe bet",
   "why your seed phrase is more important than your password",
-  "what the stock market teaches about patience"
+  "what the stock market teaches about patience",
+  "how to read crypto news without panicking"
  ],
  "made": [
   {
@@ -472,6 +473,11 @@
    "part": "v004",
    "topic": "VcriptoV: the AI assistant",
    "date": "2026-12-02"
+  },
+  {
+   "part": "412",
+   "topic": "how to read crypto news without panicking",
+   "date": "2026-12-03"
   }
  ],
  "promo_angles_done": [
@@ -482,7 +488,6 @@
  ],
  "next_promo": 5,
  "order": [
-  "376",
   "377",
   "378",
   "379",
@@ -521,6 +526,7 @@
   "409",
   "410",
   "411",
-  "v004"
+  "v004",
+  "412"
  ]
 }

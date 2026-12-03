@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "One scary crypto headline can make you want to act fast. Pause first: the headline may leave out the context that changes what it means.",
+   "img": "intro",
+   "caption": true,
+   "after": "130_s2.jpg:flip"
+  },
+  {
+   "say": "Check who published the story and when. Look for named sources, direct documents, or statements from the people involved.",
+   "img": "L164.jpg"
+  },
+  {
+   "say": "Read beyond the headline. A hack, a technical problem, and a rumor are different events, even when the wording sounds dramatic.",
+   "img": "L191.jpg"
+  },
+  {
+   "say": "Look for confirmation from reliable, independent sources. If reports disagree or key facts are missing, treat the story as unconfirmed.",
+   "img": "62_s0.jpg:flip"
+  },
+  {
+   "say": "Then separate the news from your next decision. Don’t trade just to escape fear; take time to check facts and consider your own plan.",
+   "img": "179_s0.jpg"
+  },
+  {
+   "say": "Follow for part 413: why copper prices tell you about the economy. Not financial advice.",
+   "img": "L262.jpg:flip"
+  }
+ ],
+ "it": [
+  "Un solo titolo allarmante sulla crypto può farti venire voglia di agire subito. Fermati un attimo: il titolo potrebbe non dare il contesto che cambia il significato della notizia.",
+  "Controlla chi ha pubblicato la notizia e quando. Cerca fonti citate per nome, documenti ufficiali o dichiarazioni delle persone coinvolte.",
+  "Vai oltre il titolo. Un hack, un problema tecnico e una voce sono eventi diversi, anche se le parole usate sembrano allarmanti.",
+  "Cerca conferme da fonti affidabili e indipendenti. Se le notizie si contraddicono o mancano fatti importanti, considera la notizia non confermata.",
+  "Poi separa la notizia dalla tua prossima decisione. Non fare trading solo per liberarti della paura: prenditi il tempo di verificare i fatti e valutare il tuo piano.",
+  "Segui per la parte 413: perché i prezzi del rame ti dicono com'è messa l'economia. Non è un consiglio finanziario."
+ ]
+}

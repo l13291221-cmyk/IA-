@@ -8966,6 +8966,24 @@
   "topic_it": "Cosa insegna il mercato azionario sulla pazienza",
   "next_it": "come leggere le notizie crypto senza farti prendere dal panico"
  },
+ "412": {
+  "part": 412,
+  "promo": false,
+  "hook_en": "One scary crypto headline can make you want to act fast. Pause first: the headline may leave out the context that changes what it means.",
+  "hook_it": "Un solo titolo allarmante sulla crypto può farti venire voglia di agire subito. Fermati un attimo: il titolo potrebbe non dare il contesto che cambia il significato della notizia.",
+  "points_en": [
+   "Check who published the story and when. Look for named sources, direct documents, or statements from the people involved.",
+   "Read beyond the headline. A hack, a technical problem, and a rumor are different events, even when the wording sounds dramatic."
+  ],
+  "points_it": [
+   "Controlla chi ha pubblicato la notizia e quando. Cerca fonti citate per nome, documenti ufficiali o dichiarazioni delle persone coinvolte.",
+   "Vai oltre il titolo. Un hack, un problema tecnico e una voce sono eventi diversi, anche se le parole usate sembrano allarmanti."
+  ],
+  "topic_en": "How to read crypto news without panicking",
+  "next_en": "why copper prices tell you about the economy",
+  "topic_it": "Come leggere le notizie crypto senza farti prendere dal panico",
+  "next_it": "perché i prezzi del rame ti dicono com'è messa l'economia"
+ },
  "v001": {
   "part": 1,
   "promo": true,

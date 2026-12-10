@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "A metal used in buildings and wires can offer clues about the wider economy. That metal is copper.",
+   "img": "intro",
+   "caption": true,
+   "after": "L071.jpg"
+  },
+  {
+   "say": "Copper is used in homes, power systems, electronics, and factories. When businesses and builders need more, demand for copper can rise.",
+   "img": "358_s0.jpg:flip"
+  },
+  {
+   "say": "When demand is strong, copper prices may rise; when demand weakens, they may fall. But prices also respond to supply and other forces.",
+   "img": "L312.jpg:flip"
+  },
+  {
+   "say": "That’s why people sometimes call copper a barometer of economic activity. It can hint at changing demand, but it doesn’t explain everything.",
+   "img": "220_s0.jpg"
+  },
+  {
+   "say": "Copper prices can move for many reasons, so they’re not a perfect measure of the economy. Think of them as one clue among many.",
+   "img": "08_s2.jpg:flip"
+  },
+  {
+   "say": "Follow for part 414: what makes Bitcoin different from every other coin. Not financial advice.",
+   "img": "L270.jpg:flip"
+  }
+ ],
+ "it": [
+  "Un metallo usato negli edifici e nei cavi può darci indizi sull’economia nel suo insieme. Quel metallo è il rame.",
+  "Il rame si usa nelle case, nei sistemi elettrici, nell’elettronica e nelle fabbriche. Quando aziende e costruttori ne hanno bisogno, la domanda di rame può aumentare.",
+  "Quando la domanda è forte, i prezzi del rame possono salire; quando si indebolisce, possono scendere. Ma i prezzi reagiscono anche all’offerta e ad altri fattori.",
+  "Ecco perché a volte si dice che il rame è un barometro dell’attività economica. Può dare un’idea di come cambia la domanda, ma non spiega tutto.",
+  "I prezzi del rame possono muoversi per tanti motivi, quindi non sono una misura perfetta dell’economia. Considerali come un indizio tra tanti.",
+  "Segui per la parte 414: cosa rende Bitcoin diverso da tutte le altre coin. Non è un consiglio finanziario"
+ ]
+}

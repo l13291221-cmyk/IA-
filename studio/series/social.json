@@ -8984,6 +8984,24 @@
   "topic_it": "Come leggere le notizie crypto senza farti prendere dal panico",
   "next_it": "perché i prezzi del rame ti dicono com'è messa l'economia"
  },
+ "413": {
+  "part": 413,
+  "promo": false,
+  "hook_en": "A metal used in buildings and wires can offer clues about the wider economy. That metal is copper.",
+  "hook_it": "Un metallo usato negli edifici e nei cavi può darci indizi sull’economia nel suo insieme. Quel metallo è il rame.",
+  "points_en": [
+   "Copper is used in homes, power systems, electronics, and factories. When businesses and builders need more, demand for copper can rise.",
+   "When demand is strong, copper prices may rise; when demand weakens, they may fall. But prices also respond to supply and other forces."
+  ],
+  "points_it": [
+   "Il rame si usa nelle case, nei sistemi elettrici, nell’elettronica e nelle fabbriche. Quando aziende e costruttori ne hanno bisogno, la domanda di rame può aumentare.",
+   "Quando la domanda è forte, i prezzi del rame possono salire; quando si indebolisce, possono scendere. Ma i prezzi reagiscono anche all’offerta e ad altri fattori."
+  ],
+  "topic_en": "Why copper prices tell you about the economy",
+  "next_en": "what makes Bitcoin different from every other coin",
+  "topic_it": "Perché i prezzi del rame ti dicono com'è messa l'economia",
+  "next_it": "cosa rende Bitcoin diverso da tutte le altre coin"
+ },
  "v001": {
   "part": 1,
   "promo": true,

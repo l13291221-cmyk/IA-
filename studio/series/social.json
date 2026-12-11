@@ -9002,6 +9002,23 @@
   "topic_it": "Perché i prezzi del rame ti dicono com'è messa l'economia",
   "next_it": "cosa rende Bitcoin diverso da tutte le altre coin"
  },
+ "414": {
+  "part": 414,
+  "promo": false,
+  "hook_en": "Bitcoin isn’t just the first famous cryptocurrency. Its biggest difference is who gets to change its rules.",
+  "hook_it": "Bitcoin non è solo la prima criptovaluta famosa. La differenza più grande è chi può cambiarne le regole.",
+  "points_en": [
+   "New bitcoins enter circulation through a process called mining. The rules limit how many can ever be created.",
+   "Many other coins are created by teams or organizations, and their rules can sometimes be changed by those groups."
+  ],
+  "points_it": [
+   "Molte altre coin vengono create da team o organizzazioni, e a volte quei gruppi possono cambiarne le regole."
+  ],
+  "topic_en": "What makes Bitcoin different from every other coin",
+  "next_en": "the hidden cost of keeping cash at home",
+  "topic_it": "Cosa rende Bitcoin diverso da tutte le altre coin",
+  "next_it": "il costo nascosto di tenere i contanti a casa"
+ },
  "v001": {
   "part": 1,
   "promo": true,

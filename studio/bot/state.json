@@ -1,16 +1,8 @@
 {
- "next_part": 414,
+ "next_part": 415,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "378": [
-   "378_s0",
-   "40_s0",
-   "L103",
-   "L185",
-   "L257",
-   "p230_s0"
-  ],
   "379": [
    "227_s0",
    "326_s0",
@@ -322,6 +314,14 @@
    "L071",
    "L270",
    "L312"
+  ],
+  "414": [
+   "04_s6",
+   "248_s0",
+   "L046",
+   "L101",
+   "L154",
+   "L297"
   ]
  },
  "topics_done": [
@@ -347,7 +347,8 @@
   "why your seed phrase is more important than your password",
   "what the stock market teaches about patience",
   "how to read crypto news without panicking",
-  "why copper prices tell you about the economy"
+  "why copper prices tell you about the economy",
+  "what makes Bitcoin different from every other coin"
  ],
  "made": [
   {
@@ -484,6 +485,11 @@
    "part": "413",
    "topic": "why copper prices tell you about the economy",
    "date": "2026-12-10"
+  },
+  {
+   "part": "414",
+   "topic": "what makes Bitcoin different from every other coin",
+   "date": "2026-12-11"
   }
  ],
  "promo_angles_done": [
@@ -494,7 +500,6 @@
  ],
  "next_promo": 5,
  "order": [
-  "378",
   "379",
   "380",
   "381",
@@ -533,6 +538,7 @@
   "411",
   "v004",
   "412",
-  "413"
+  "413",
+  "414"
  ]
 }

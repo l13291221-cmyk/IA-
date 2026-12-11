@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Bitcoin isn’t just the first famous cryptocurrency. Its biggest difference is who gets to change its rules.",
+   "img": "intro",
+   "caption": true,
+   "after": "L046.jpg:flip"
+  },
+  {
+   "say": "Bitcoin has no company or single leader in charge. Its network is run by computers around the world that follow shared rules.",
+   "img": "L154.jpg"
+  },
+  {
+   "say": "New bitcoins enter circulation through a process called mining. The rules limit how many can ever be created.",
+   "img": "L297.jpg"
+  },
+  {
+   "say": "Many other coins are created by teams or organizations, and their rules can sometimes be changed by those groups.",
+   "img": "L101.jpg:flip"
+  },
+  {
+   "say": "That doesn’t make Bitcoin automatically better or safer. It means each coin has different people, rules, and risks to understand.",
+   "img": "248_s0.jpg:flip"
+  },
+  {
+   "say": "Follow for part 415: the hidden cost of keeping cash at home. Not financial advice.",
+   "img": "04_s6.jpg"
+  }
+ ],
+ "it": [
+  "Bitcoin non è solo la prima criptovaluta famosa. La differenza più grande è chi può cambiarne le regole.",
+  "Bitcoin non ha un’azienda o un singolo leader al comando. La sua rete è gestita da computer in tutto il mondo che seguono regole condivise.",
+  "I nuovi bitcoin entrano in circolazione attraverso un processo chiamato mining. Le regole limitano quanti ne potranno essere creati in totale.",
+  "Molte altre coin vengono create da team o organizzazioni, e a volte quei gruppi possono cambiarne le regole.",
+  "Questo non rende Bitcoin automaticamente migliore o più sicuro. Significa che ogni coin ha persone, regole e rischi diversi da capire.",
+  "Segui per la parte 415: il costo nascosto di tenere i contanti a casa. Non è un consiglio finanziario."
+ ]
+}

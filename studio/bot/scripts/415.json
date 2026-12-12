@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Cash at home can feel safe, but there’s a cost you may not see: over time, the same money can buy less.",
+   "img": "intro",
+   "caption": true,
+   "after": "330_s0.jpg"
+  },
+  {
+   "say": "When prices rise, each unit of money usually buys fewer goods and services. This is called inflation.",
+   "img": "156_s2.jpg:flip"
+  },
+  {
+   "say": "Cash tucked away doesn’t earn interest. So if prices rise, its buying power can fall while the amount of cash stays the same.",
+   "img": "271_s0.jpg"
+  },
+  {
+   "say": "There are other risks, too. Cash at home can be lost, stolen, or damaged, and it may not be easy to replace.",
+   "img": "175_s0.jpg:flip"
+  },
+  {
+   "say": "Keeping some cash for immediate needs can be useful. But think about what you need it for, and how safely you can store it.",
+   "img": "342_s0.jpg"
+  },
+  {
+   "say": "Follow for part 416: why small caps can go to zero. Not financial advice.",
+   "img": "L256.jpg:flip"
+  }
+ ],
+ "it": [
+  "Tenere contanti in casa può sembrare sicuro, ma c’è un costo che potresti non vedere: col tempo, con gli stessi soldi puoi comprare meno cose.",
+  "Quando i prezzi salgono, di solito ogni unità di denaro permette di comprare meno beni e servizi. Si chiama inflazione.",
+  "I contanti messi da parte non fruttano interessi. Quindi, se i prezzi salgono, il loro potere d’acquisto può diminuire, anche se la somma resta la stessa.",
+  "Ci sono anche altri rischi. I contanti in casa possono andare persi, essere rubati o rovinarsi, e non è detto che sia facile recuperarli.",
+  "Tenere un po’ di contanti per le spese immediate può essere utile. Ma pensa a cosa ti servono e a quanto puoi conservarli al sicuro.",
+  "Segui per la parte 416: perché le small cap possono azzerarsi. Non è un consiglio finanziario."
+ ]
+}

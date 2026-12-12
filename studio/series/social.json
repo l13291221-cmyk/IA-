@@ -9019,6 +9019,23 @@
   "topic_it": "Cosa rende Bitcoin diverso da tutte le altre coin",
   "next_it": "il costo nascosto di tenere i contanti a casa"
  },
+ "415": {
+  "part": 415,
+  "promo": false,
+  "hook_en": "Cash at home can feel safe, but there’s a cost you may not see: over time, the same money can buy less.",
+  "hook_it": "Tenere contanti in casa può sembrare sicuro, ma c’è un costo che potresti non vedere: col tempo, con gli stessi soldi puoi comprare meno cose.",
+  "points_en": [
+   "When prices rise, each unit of money usually buys fewer goods and services. This is called inflation.",
+   "There are other risks, too. Cash at home can be lost, stolen, or damaged, and it may not be easy to replace."
+  ],
+  "points_it": [
+   "Quando i prezzi salgono, di solito ogni unità di denaro permette di comprare meno beni e servizi. Si chiama inflazione."
+  ],
+  "topic_en": "The hidden cost of keeping cash at home",
+  "next_en": "why small caps can go to zero",
+  "topic_it": "Il costo nascosto di tenere i contanti a casa",
+  "next_it": "perché le small cap possono azzerarsi"
+ },
  "v001": {
   "part": 1,
   "promo": true,

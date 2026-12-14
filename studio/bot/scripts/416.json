@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "A tiny crypto token can lose nearly all its value—or become impossible to sell. Here’s how that happens.",
+   "img": "intro",
+   "caption": true,
+   "after": "L147.jpg:flip"
+  },
+  {
+   "say": "Small-cap projects have less money, fewer users, and thinner trading markets than larger, established cryptocurrencies.",
+   "img": "30_s1.jpg"
+  },
+  {
+   "say": "If buyers disappear, even a small sale can push the price down sharply, and finding another buyer may be difficult.",
+   "img": "L291.jpg:flip"
+  },
+  {
+   "say": "Some projects also fail when the team stops working, the technology breaks, or people lose trust and leave.",
+   "img": "279_s0.jpg"
+  },
+  {
+   "say": "A token reaching zero isn’t the only risk: it may still show a price while being hard to trade or use.",
+   "img": "L050.jpg"
+  },
+  {
+   "say": "Follow for part 417: how to start investing with very little money. Not financial advice.",
+   "img": "L268.jpg:flip"
+  }
+ ],
+ "it": [
+  "Un piccolo token crypto può perdere quasi tutto il suo valore, o diventare impossibile da vendere. Ecco come succede.",
+  "I progetti a bassa capitalizzazione hanno meno fondi, meno utenti e mercati di trading meno liquidi rispetto alle criptovalute più grandi e consolidate.",
+  "Se gli acquirenti spariscono, anche una piccola vendita può far crollare il prezzo, e trovare un altro acquirente può essere difficile.",
+  "Alcuni progetti falliscono anche quando il team smette di lavorare, la tecnologia si blocca o le persone perdono fiducia e se ne vanno.",
+  "Il rischio non è solo che un token arrivi a zero: potrebbe continuare ad avere un prezzo, ma essere difficile da scambiare o usare.",
+  "Segui per la parte 417: come iniziare a investire con pochissimi soldi. Non è un consiglio finanziario."
+ ]
+}

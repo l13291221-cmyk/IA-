@@ -1,21 +1,8 @@
 {
- "next_part": 416,
+ "next_part": 417,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "380": [
-   "05_s6",
-   "11_s4",
-   "334_s0",
-   "380_s0",
-   "L143",
-   "L173",
-   "L178",
-   "L197",
-   "L248",
-   "p290_s0",
-   "p380_s0"
-  ],
   "381": [
    "04_s5",
    "218_s0",
@@ -322,6 +309,14 @@
    "330_s0",
    "342_s0",
    "L256"
+  ],
+  "416": [
+   "279_s0",
+   "30_s1",
+   "L050",
+   "L147",
+   "L268",
+   "L291"
   ]
  },
  "topics_done": [
@@ -349,7 +344,8 @@
   "how to read crypto news without panicking",
   "why copper prices tell you about the economy",
   "what makes Bitcoin different from every other coin",
-  "the hidden cost of keeping cash at home"
+  "the hidden cost of keeping cash at home",
+  "why small caps can go to zero"
  ],
  "made": [
   {
@@ -496,6 +492,11 @@
    "part": "415",
    "topic": "the hidden cost of keeping cash at home",
    "date": "2026-12-12"
+  },
+  {
+   "part": "416",
+   "topic": "why small caps can go to zero",
+   "date": "2026-12-14"
   }
  ],
  "promo_angles_done": [
@@ -506,7 +507,6 @@
  ],
  "next_promo": 5,
  "order": [
-  "380",
   "381",
   "382",
   "383",
@@ -545,6 +545,7 @@
   "412",
   "413",
   "414",
-  "415"
+  "415",
+  "416"
  ]
 }

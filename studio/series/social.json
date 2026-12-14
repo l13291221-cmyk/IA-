@@ -9036,6 +9036,25 @@
   "topic_it": "Il costo nascosto di tenere i contanti a casa",
   "next_it": "perché le small cap possono azzerarsi"
  },
+ "416": {
+  "part": 416,
+  "promo": false,
+  "hook_en": "A tiny crypto token can lose nearly all its value—or become impossible to sell. Here’s how that happens.",
+  "hook_it": "Un piccolo token crypto può perdere quasi tutto il suo valore, o diventare impossibile da vendere. Ecco come succede.",
+  "points_en": [
+   "Small-cap projects have less money, fewer users, and thinner trading markets than larger, established cryptocurrencies.",
+   "If buyers disappear, even a small sale can push the price down sharply, and finding another buyer may be difficult.",
+   "Some projects also fail when the team stops working, the technology breaks, or people lose trust and leave."
+  ],
+  "points_it": [
+   "I progetti a bassa capitalizzazione hanno meno fondi, meno utenti e mercati di trading meno liquidi rispetto alle criptovalute più grandi e consolidate.",
+   "Se gli acquirenti spariscono, anche una piccola vendita può far crollare il prezzo, e trovare un altro acquirente può essere difficile."
+  ],
+  "topic_en": "Why small caps can go to zero",
+  "next_en": "how to start investing with very little money",
+  "topic_it": "Perché le small cap possono azzerarsi",
+  "next_it": "come iniziare a investire con pochissimi soldi"
+ },
  "v001": {
   "part": 1,
   "promo": true,

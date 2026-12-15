@@ -312,6 +312,50 @@ def chunk_words(words, max_words=3, max_chars=17):
     return chunks
 
 
+def headline_lines(text, max_w=1000):
+    """L'ARGOMENTO del video scritto grande (al posto di «PART N» + nome della serie): parole
+    intere, al massimo 3 righe; se non ci sta, il carattere si rimpicciolisce (da 104 a 64).
+    Ritorna (righe, grandezza del carattere)."""
+    words = text.upper().split()
+    for size in range(104, 60, -4):
+        f = font(F_BLACK, size)
+        lines, cur = [], ""
+        for w in words:
+            cand = (cur + " " + w).strip()
+            if cur and f.getlength(cand) > max_w:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = cand
+        if cur:
+            lines.append(cur)
+        if len(lines) <= 3 and all(f.getlength(ln) <= max_w for ln in lines):
+            break
+    return lines, size
+
+
+def headline_layer(headline, badge=None):
+    """INIZIO NUOVO (15/12/2026): su YouTube il 90% scorreva via nel primo secondo, che mostrava
+    «PART 23 · HOW TO INVEST IN CRYPTO» (chi non ci conosce pensa di aver perso le prime 22).
+    Ora: piccola etichetta in alto (es. CRYPTO BASICS) e l'argomento grande, visibili dal primo
+    fotogramma, nello spazio sopra l'immagine (i sottotitoli sono più in basso, a CAP_Y)."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    if badge:
+        f = font(F_BLACK, 52)
+        tw = f.getlength(badge)
+        bx0, by0 = (W - tw) / 2 - 30, 150
+        d.rounded_rectangle((bx0, by0, bx0 + tw + 60, by0 + 78), radius=39, fill=GOLD + (255,))
+        d.text((W / 2, by0 + 41), badge, font=f, fill=(15, 15, 20), anchor="mm")
+    lines, size = headline_lines(headline)
+    step = int(size * 1.1)
+    y = (260 + 590) / 2 - step * (len(lines) - 1) / 2       # al centro tra l'etichetta e l'immagine
+    for i, ln in enumerate(lines):
+        col = GOLD if len(lines) > 1 and i == len(lines) - 1 else WHITE
+        draw_text_stroke(d, (W / 2, y + i * step), ln, font(F_BLACK, size), col, stroke=10)
+    return layer
+
+
 def intro_title_layer(series, part, alpha, part_label="PART", badge=None):
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -349,7 +393,7 @@ def read_intro_frames(path):
     return arr
 
 
-def intro_frame(sq, series, part, t, part_label="PART", badge=None):
+def intro_frame(sq, series, part, t, part_label="PART", badge=None, headline=None):
     fg = Image.fromarray(sq)
     bg = fg.resize((H, H), Image.BILINEAR).crop(((H - W) // 2, 0, (H - W) // 2 + W, H))
     bg = bg.resize((W // 4, H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(10)).resize((W, H), Image.BILINEAR)
@@ -360,6 +404,9 @@ def intro_frame(sq, series, part, t, part_label="PART", badge=None):
     d = ImageDraw.Draw(canvas)
     d.rectangle((0, y0 - 6, W, y0 + 1080 + 6), fill=GOLD + (255,))
     canvas.paste(fg, (0, y0))
+    if headline:                       # l'argomento si vede SUBITO, dal primo fotogramma
+        canvas.alpha_composite(headline_layer(headline, badge))
+        return canvas
     alpha = min(1.0, max(0.0, (t - 0.15) / 0.35))
     if alpha > 0:
         canvas.alpha_composite(intro_title_layer(series, part, alpha, part_label, badge))
@@ -493,7 +540,8 @@ def build(spec_path, out_path):
         st, en, kind, _ = segs[idx]
         if kind == "intro":
             fi = min(len(intro_frames) - 1, int(t * FPS))
-            return intro_frame(intro_frames[fi], series, part, t, spec.get("part_label", "PART"), spec.get("badge"))
+            return intro_frame(intro_frames[fi], series, part, t, spec.get("part_label", "PART"), spec.get("badge"),
+                               spec.get("headline"))
         p = (t - st) / max(0.01, en - st)
         return kb[idx].frame(p).convert("RGBA")
 

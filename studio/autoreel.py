@@ -578,6 +578,13 @@ def make_italian(spec, key, it_lines=None):
                                     **{f: sc[f] for f in ("caption", "after") if f in sc},
                                     **({"show": {"VcriptoV punto com": "VCRIPTOV.COM"}} if "VcriptoV punto com" in t else {}))
                                for t, sc in zip(it, spec["scenes"])])
+        if spec.get("headline"):           # l'argomento del primo fotogramma, anche lui in italiano
+            tr = translate_it([spec["headline"]])
+            if tr:
+                it_spec.update(headline=tr[0], badge=FIRST_FRAME_BADGE_IT.get(spec.get("badge"), spec.get("badge")))
+            else:                          # traduzione non riuscita: l'inizio di prima («PARTE N»)
+                it_spec.pop("headline", None)
+                it_spec.pop("badge", None)
         os.makedirs(os.path.join(BOT_DIR, "scripts"), exist_ok=True)
         json.dump({"en": spec["scenes"], "it": it}, open(os.path.join(BOT_DIR, "scripts", f"{key}.json"), "w"),
                   indent=1, ensure_ascii=False)
@@ -592,6 +599,17 @@ def make_italian(spec, key, it_lines=None):
         print("copia italiana:", upload_release(out, spec["part"], it_tag()), flush=True)
     except BaseException as exc:          # anche SystemExit dei caricamenti: mai fermare il bot
         print(f"copia italiana non riuscita: {exc}", flush=True)
+
+
+FIRST_FRAME_BADGE = {"C": "CRYPTO BASICS", "G": "MONEY BASICS"}
+FIRST_FRAME_BADGE_IT = {"CRYPTO BASICS": "CRYPTO: LE BASI", "MONEY BASICS": "SOLDI: LE BASI"}
+
+
+def first_frame(cat, topic):
+    """PRIMO FOTOGRAMMA (15/12/2026): l'argomento grande + un'etichetta corta, al posto di
+    «PART N» + nome della serie (su YouTube il 90% scorreva via nel primo secondo). Il numero
+    della parte resta solo nel nome del file e nella frase finale."""
+    return {"badge": FIRST_FRAME_BADGE.get(cat, "MONEY BASICS"), "headline": topic}
 
 
 def hook_first(spec, it_lines=None):
@@ -620,7 +638,7 @@ def make_series(state, lib):
     key = f"{part:03d}"
     imgs, used = choose_images(scenes, key, state, lib)
     spec = {"part": part, "series": series, "voice": "en-US-AndrewNeural", "rate": "+6%", "intro": INTRO,
-            "img_dir": LIB_DIR, "max_seconds": MAX_SECONDS,
+            "img_dir": LIB_DIR, "max_seconds": MAX_SECONDS, **first_frame(cat, topic),
             "scenes": [{"say": ("How to invest in crypto. " if cat == "C" else "How to invest. ") + f"Part {part}.",
                         "img": "intro"}] + [{"say": s["say"], "img": im} for s, im in zip(scenes, imgs)]}
     spec, it_lines = hook_first(spec, it_from_bank(spec, scenes, nxt[1]))
@@ -691,7 +709,7 @@ def remake(state, lib, key):
                        "visual": "wolf points at the viewer"})
         imgs, used = choose_images(scenes, key, state, lib)
         spec = {"part": part, "series": series, "voice": "en-US-AndrewNeural", "rate": "+6%", "intro": INTRO,
-                "img_dir": LIB_DIR, "max_seconds": MAX_SECONDS,
+                "img_dir": LIB_DIR, "max_seconds": MAX_SECONDS, **first_frame(cat, topic),
                 "scenes": [{"say": ("How to invest in crypto. " if cat == "C" else "How to invest. ") + f"Part {part}.",
                             "img": "intro"}] + [{"say": s["say"], "img": im} for s, im in zip(scenes, imgs)]}
         tag, it_lines = None, it_from_bank(spec, scenes, nxt)

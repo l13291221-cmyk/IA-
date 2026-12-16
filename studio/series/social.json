@@ -9055,6 +9055,26 @@
   "topic_it": "Perché le small cap possono azzerarsi",
   "next_it": "come iniziare a investire con pochissimi soldi"
  },
+ "417": {
+  "part": 417,
+  "promo": false,
+  "hook_en": "You don't need to be rich to start investing. You need a habit.",
+  "hook_it": "Per iniziare a investire non serve essere ricchi. Serve un'abitudine.",
+  "points_en": [
+   "First, build a small emergency fund. Money you may need next month should never be in the market.",
+   "Then pick an amount so small that losing it would not change your life.",
+   "Watch the fees. On a tiny amount, a fixed fee can eat a big slice."
+  ],
+  "points_it": [
+   "Prima crea un piccolo fondo per le emergenze. I soldi che ti servono il mese prossimo non devono stare sul mercato.",
+   "Poi scegli una cifra così piccola che perderla non ti cambierebbe la vita.",
+   "Guarda le commissioni. Su una cifra piccola, un costo fisso può mangiarne una bella fetta."
+  ],
+  "topic_en": "How to start investing with very little money",
+  "next_en": "what to do when your coin drops fifty percent",
+  "topic_it": "Come iniziare a investire con pochissimi soldi",
+  "next_it": "cosa fare quando la tua moneta perde metà del valore"
+ },
  "v001": {
   "part": 1,
   "promo": true,

@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "You don't need to be rich to start investing. You need a habit.",
+   "img": "intro",
+   "caption": true,
+   "after": "L106.jpg"
+  },
+  {
+   "say": "First, build a small emergency fund. Money you may need next month should never be in the market.",
+   "img": "L104.jpg"
+  },
+  {
+   "say": "Then pick an amount so small that losing it would not change your life.",
+   "img": "08_s4.jpg"
+  },
+  {
+   "say": "Watch the fees. On a tiny amount, a fixed fee can eat a big slice.",
+   "img": "21_s0.jpg"
+  },
+  {
+   "say": "Starting small has one huge advantage: your first mistakes will be cheap.",
+   "img": "129_s0.jpg"
+  },
+  {
+   "say": "Follow for part 418: what to do when your coin drops fifty percent. Not financial advice.",
+   "img": "L363.jpg:flip"
+  }
+ ],
+ "it": [
+  "Per iniziare a investire non serve essere ricchi. Serve un'abitudine.",
+  "Prima crea un piccolo fondo per le emergenze. I soldi che ti servono il mese prossimo non devono stare sul mercato.",
+  "Poi scegli una cifra così piccola che perderla non ti cambierebbe la vita.",
+  "Guarda le commissioni. Su una cifra piccola, un costo fisso può mangiarne una bella fetta.",
+  "Iniziare in piccolo ha un grande vantaggio: i primi errori ti costeranno poco.",
+  "Segui per la parte 418: cosa fare quando la tua moneta perde metà del valore. Non è un consiglio finanziario."
+ ]
+}

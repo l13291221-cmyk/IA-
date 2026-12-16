@@ -1,16 +1,8 @@
 {
- "next_part": 417,
+ "next_part": 418,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "381": [
-   "04_s5",
-   "218_s0",
-   "338_s0",
-   "381_s0",
-   "L135",
-   "L259"
-  ],
   "382": [
    "02_s6",
    "07_s2",
@@ -317,6 +309,14 @@
    "L147",
    "L268",
    "L291"
+  ],
+  "417": [
+   "08_s4",
+   "129_s0",
+   "21_s0",
+   "L104",
+   "L106",
+   "L363"
   ]
  },
  "topics_done": [
@@ -345,7 +345,8 @@
   "why copper prices tell you about the economy",
   "what makes Bitcoin different from every other coin",
   "the hidden cost of keeping cash at home",
-  "why small caps can go to zero"
+  "why small caps can go to zero",
+  "how to start investing with very little money"
  ],
  "made": [
   {
@@ -497,6 +498,11 @@
    "part": "416",
    "topic": "why small caps can go to zero",
    "date": "2026-12-14"
+  },
+  {
+   "part": "417",
+   "topic": "how to start investing with very little money",
+   "date": "2026-12-16"
   }
  ],
  "promo_angles_done": [
@@ -507,7 +513,6 @@
  ],
  "next_promo": 5,
  "order": [
-  "381",
   "382",
   "383",
   "384",
@@ -546,6 +551,7 @@
   "413",
   "414",
   "415",
-  "416"
+  "416",
+  "417"
  ]
 }

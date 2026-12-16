@@ -3,14 +3,6 @@
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "382": [
-   "02_s6",
-   "07_s2",
-   "382_s0",
-   "39_s2",
-   "L012",
-   "L199"
-  ],
   "383": [
    "339_s0",
    "383_s0",
@@ -317,6 +309,13 @@
    "L104",
    "L106",
    "L363"
+  ],
+  "v005": [
+   "216_s0",
+   "376_s0",
+   "L247",
+   "p110_s0",
+   "p140_s0"
   ]
  },
  "topics_done": [
@@ -503,17 +502,22 @@
    "part": "417",
    "topic": "how to start investing with very little money",
    "date": "2026-12-16"
+  },
+  {
+   "part": "v005",
+   "topic": "VcriptoV: tap a candle and see the news behind it",
+   "date": "2026-12-16"
   }
  ],
  "promo_angles_done": [
   "what a VcriptoV alert looks like",
   "your money stays on your own exchange",
   "start for free",
-  "the AI assistant"
+  "the AI assistant",
+  "tap a candle and see the news behind it"
  ],
- "next_promo": 5,
+ "next_promo": 6,
  "order": [
-  "382",
   "383",
   "384",
   "385",
@@ -552,6 +556,7 @@
   "414",
   "415",
   "416",
-  "417"
+  "417",
+  "v005"
  ]
 }

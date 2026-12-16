@@ -1,0 +1,33 @@
+{
+ "en": [
+  {
+   "say": "Why did the price jump at that exact moment? Tap the candle, and find out.",
+   "img": "intro",
+   "caption": true,
+   "after": "p140_s0.jpg"
+  },
+  {
+   "say": "VcriptoV looks for the news of that moment, and counts how many trusted outlets confirm it.",
+   "img": "216_s0.jpg"
+  },
+  {
+   "say": "Below, you see what the real market numbers said. It's free, once your exchange is connected.",
+   "img": "p110_s0.jpg:flip"
+  },
+  {
+   "say": "No guessing, no rumors. Just what happened, and who reported it.",
+   "img": "376_s0.jpg"
+  },
+  {
+   "say": "Start free at VcriptoV dot com. Link in bio. Not financial advice.",
+   "img": "L247.jpg"
+  }
+ ],
+ "it": [
+  "Perché il prezzo è saltato proprio in quel momento? Tocca la candela e scoprilo.",
+  "VcriptoV cerca le notizie di quel momento e conta quante testate affidabili le confermano.",
+  "Sotto vedi cosa dicevano i numeri veri del mercato. È gratis, una volta collegato il tuo exchange.",
+  "Niente ipotesi, niente voci. Solo cosa è successo, e chi l'ha scritto.",
+  "Inizia gratis su VcriptoV punto com. Link in bio. Non è un consiglio finanziario."
+ ]
+}

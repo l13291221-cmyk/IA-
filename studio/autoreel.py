@@ -65,7 +65,7 @@ GH_MODELS = "https://models.github.ai/inference/chat/completions"
 GH_MODELS_LIST = []           # GitHub Models è stato chiuso da GitHub il 30/07/2026 (risponde "OK" e basta)
 POLLINATIONS = "https://text.pollinations.ai/openai"
 LLM7 = "https://api.llm7.io/v1/chat/completions"     # gratis, senza chiave (provata l'8/10/2026)
-LLM7_MODELS = ["GLM-5.3-Flash", "gemma4:31b", "codestral-latest"]
+LLM7_MODELS = ["GLM-5.3-Flash", "gemma4:31b", "codestral-latest"]     # riserva, se l'elenco non risponde
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 GEMINI_MODELS = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"]
 MISTRAL = "https://api.mistral.ai/v1/chat/completions"
@@ -97,31 +97,32 @@ PROMO_FACTS = """- VcriptoV is a website for crypto and commodity markets: chart
 - Each level shows how many times the price turned there and how far the price is now.
 - When the price gets close to a level you follow, or breaks it, you get a message inside the website and a push notification on your phone. Levels and alerts are for people with an account.
 - A level is not a forecast and not financial advice: the price can break it at any moment. The user always decides.
-- Your money stays on your own exchange (for example Kraken or Binance). VcriptoV never holds funds and the software can't withdraw them.
-- You connect your exchange with API keys you create yourself. Keys are stored encrypted, and keys with withdrawal permission are refused. You can revoke keys anytime from your exchange.
+- Your money stays on your own exchange. Today you can connect Bybit (crypto) or Capital.com (crypto, gold, silver, oil through CFDs, which are complex and high risk). VcriptoV never holds funds and can't withdraw them.
+- You connect your exchange with API keys you create yourself. Keys are stored encrypted; they must never have the withdrawal permission (on Bybit, a key that can withdraw is refused). You can revoke keys anytime from your exchange.
 - Real trading is off by default. Charts, levels and alerts work without it.
-- The buying plan (DCA) buys a fixed amount on your own exchange account on the day you choose, never above the maximum you set. You can pause it anytime.
+- The buying plan (DCA) works with Bybit: it buys a fixed amount on your own account on the day you choose, never above the maximum you set. You can pause it anytime.
 - You can start for free, no card needed: get an access code by email. Credits are used only for extras like the AI assistant.
 - The AI assistant answers questions about crypto, markets and investing in plain words, in many languages. It is not a financial advisor.
 - The dashboard shows your exchange balance, the market at a glance, your orders and the history of your buying plan.
 - Setup takes a few minutes. No coding needed.
 - The website and the assistant are available in many languages.
-- There is a live prices page, daily articles (the VcriptoV journal) and a podcast in English (Spotify, Apple Podcasts, Amazon, and the website).
+- Crypto prices, the VcriptoV journal (articles on news confirmed by several outlets) and the podcast in English (Spotify and the website) are open to everyone, without an account.
+- Tap a candle on a chart: VcriptoV shows the news of that moment, how many trusted outlets confirm it, and the real market numbers. Free once your exchange is connected.
 - The website can be installed on the phone home screen like an app.
 - Real people answer support questions by email and WhatsApp. VcriptoV never asks for seed phrases or passwords.
 - Creators can join the partner program ("Earn with us" page).
-- VcriptoV is not affiliated with any exchange. You can cancel auto-renewal anytime from settings.
+- VcriptoV is not a bank, a broker or an exchange. You can cancel auto-renewal anytime from settings.
 - The wolf in the videos is the VcriptoV mascot: calm, careful, never gambling.
 - VcriptoV does NOT send trading signals, does NOT trade for you with one tap, and does NOT promise profits."""
 
 PROMO_ANGLES = [
     "what a VcriptoV alert looks like", "your money stays on your own exchange", "start for free",
-    "the AI assistant", "ceilings and floors on gold too", "the dashboard", "learning without real money",
+    "the AI assistant", "tap a candle and see the news behind it", "ceilings and floors on gold too", "the dashboard", "learning without real money",
     "setup in a few minutes", "the podcast", "the daily articles", "honesty: levels can break",
     "install it like an app", "a plan before every trade: where the floor and the ceiling are",
     "the buying plan: a little every month", "it speaks your language", "live prices",
     "the partner program for creators", "real people for support",
-    "works with the exchange you already use", "who is the wolf", "data doesn't panic",
+    "which exchanges work with VcriptoV", "who is the wolf", "data doesn't panic",
     "you are always in control", "made for beginners", "how your keys stay safe", "what VcriptoV is not",
     "crypto never sleeps, VcriptoV doesn't either", "what a ceiling and a floor are",
     "learning and tools together", "why we built VcriptoV",
@@ -169,6 +170,20 @@ def _chat(url, model, prompt, temperature, headers=None, extra=None):
     return None, f"{r.status_code} {r.text[:200]}"
 
 
+def llm7_models():
+    """I modelli di llm7 GRATIS e accesi adesso (l'elenco cambia spesso: il 16/12/2026 due dei tre scritti
+    a mano erano spenti e il video è saltato). Prima quelli del livello «turbo» (aperti a tutti), al massimo 5."""
+    try:
+        data = requests.get(LLM7.replace("/chat/completions", "/models"), timeout=30).json()["data"]
+        free = [(m.get("tier") != "turbo", -float(m.get("availability_last_hour_percent") or 0), m["id"]) for m in data
+                if m.get("model_type") == "chat" and not m.get("usage_based_only")
+                and float(m.get("availability_last_hour_percent") or 0) >= 50]
+        return [m[-1] for m in sorted(free)][:5] or LLM7_MODELS
+    except Exception as exc:
+        print("elenco modelli llm7:", exc, flush=True)
+        return LLM7_MODELS
+
+
 def ask_ai(prompt, temperature=0.7):
     errors = []
     tok = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -184,7 +199,7 @@ def ask_ai(prompt, temperature=0.7):
             except Exception as exc:
                 errors.append(f"github {m}: {exc}")
     ltok = os.environ.get("LLM7_API_KEY", "").strip()   # facoltativo: con la chiave gratuita più richieste
-    for m in LLM7_MODELS:                             # llm7.io: gratis, senza chiave
+    for m in llm7_models():                           # llm7.io: gratis, senza chiave
         try:
             text, err = _chat(LLM7, m, prompt, temperature, {"Authorization": f"Bearer {ltok}"} if ltok else None)
             if text:
@@ -372,7 +387,7 @@ def backlog():
     return out
 
 
-def next_topics(state, k=2):
+def next_topics(state, k=2, all_=False):
     done = set(t.lower() for t in state.get("topics_done", []))
     todo = [x for x in backlog() if x[1].lower() not in done]
     while len(todo) < k:      # backlog finito: l'AI inventa un argomento nuovo
@@ -383,7 +398,7 @@ def next_topics(state, k=2):
             todo.append(("C" if crypto else "G", t))
             with open(BACKLOG, "a") as f:
                 f.write(f"\n{'C' if crypto else 'G'}|{t}")
-    return todo[:k]
+    return todo if all_ else todo[:k]
 
 
 # ------------------------------------------------------------------ immagini
@@ -579,7 +594,8 @@ def make_italian(spec, key, it_lines=None):
                                     **({"show": {"VcriptoV punto com": "VCRIPTOV.COM"}} if "VcriptoV punto com" in t else {}))
                                for t, sc in zip(it, spec["scenes"])])
         if spec.get("headline"):           # l'argomento del primo fotogramma, anche lui in italiano
-            tr = translate_it([spec["headline"]])
+            e = bank_entry("series", spec["headline"]) or {}
+            tr = [e["topic_it"]] if e.get("topic_it") else translate_it([spec["headline"]])
             if tr:
                 it_spec.update(headline=tr[0], badge=FIRST_FRAME_BADGE_IT.get(spec.get("badge"), spec.get("badge")))
             else:                          # traduzione non riuscita: l'inizio di prima («PARTE N»)
@@ -632,6 +648,8 @@ def make_series(state, lib):
     (cat, topic), nxt = next_topics(state, 2)
     series = "HOW TO INVEST IN CRYPTO" if cat == "C" else "HOW TO INVEST"
     print(f"reel {part:03d}: {topic} ({series})", flush=True)
+    print("copioni pronti in anticipo per i prossimi giorni:",
+          sum(1 for _, t in next_topics(state, 2, all_=True) if bank_entry("series", t)), flush=True)
     scenes = write_script(topic, series)
     scenes.append({"say": f"Follow for part {part + 1}: {nxt[1]}. Not financial advice.",
                    "visual": "wolf points at the viewer"})

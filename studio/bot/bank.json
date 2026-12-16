@@ -62,30 +62,1530 @@
   },
   "how central banks buy gold": {
    "topic_it": "come le banche centrali comprano l'oro"
+  },
+  "how to start investing with very little money": {
+   "topic_it": "come iniziare a investire con pochissimi soldi",
+   "scenes": [
+    {
+     "say": "You don't need to be rich to start investing. You need a habit.",
+     "visual": "small coins jar saving wolf",
+     "it": "Per iniziare a investire non serve essere ricchi. Serve un'abitudine."
+    },
+    {
+     "say": "First, build a small emergency fund. Money you may need next month should never be in the market.",
+     "visual": "emergency fund piggy bank umbrella",
+     "it": "Prima crea un piccolo fondo per le emergenze. I soldi che ti servono il mese prossimo non devono stare sul mercato."
+    },
+    {
+     "say": "Then pick an amount so small that losing it would not change your life.",
+     "visual": "few coins in hand careful",
+     "it": "Poi scegli una cifra così piccola che perderla non ti cambierebbe la vita."
+    },
+    {
+     "say": "Watch the fees. On a tiny amount, a fixed fee can eat a big slice.",
+     "visual": "scissors cutting coin fee",
+     "it": "Guarda le commissioni. Su una cifra piccola, un costo fisso può mangiarne una bella fetta."
+    },
+    {
+     "say": "Starting small has one huge advantage: your first mistakes will be cheap.",
+     "visual": "student learning chart calm",
+     "it": "Iniziare in piccolo ha un grande vantaggio: i primi errori ti costeranno poco."
+    }
+   ]
+  },
+  "what to do when your coin drops fifty percent": {
+   "topic_it": "cosa fare quando la tua moneta perde metà del valore",
+   "scenes": [
+    {
+     "say": "Your coin just lost half its value. The worst move is the one you make in the next five minutes.",
+     "visual": "falling red chart panic phone",
+     "it": "La tua moneta ha appena perso metà del valore. La mossa peggiore è quella dei prossimi cinque minuti."
+    },
+    {
+     "say": "Remember the math: after a fifty percent drop, the price must double just to get back.",
+     "visual": "stairs climbing mountain chart",
+     "it": "Ricorda i conti: dopo un calo del cinquanta per cento, il prezzo deve raddoppiare solo per tornare dov'era."
+    },
+    {
+     "say": "Ask one question. Did the whole market fall, or only this coin?",
+     "visual": "magnifying glass many coins",
+     "it": "Fatti una domanda: è sceso tutto il mercato o solo questa moneta?"
+    },
+    {
+     "say": "If the reason you bought it is gone, holding is hope, not a plan.",
+     "visual": "broken bridge wolf thinking",
+     "it": "Se il motivo per cui l'avevi comprata non c'è più, tenerla è speranza, non un piano."
+    },
+    {
+     "say": "And if you can't sleep, you probably put in too much. That's the real lesson.",
+     "visual": "sleepless night bed worried",
+     "it": "E se non dormi, forse ci avevi messo troppo. È questa la vera lezione."
+    }
+   ]
+  },
+  "why diversification works over the long run": {
+   "topic_it": "perché diversificare funziona nel lungo periodo",
+   "scenes": [
+    {
+     "say": "Nobody knows which investment will win next year. That's exactly why people spread their money.",
+     "visual": "many paths crossroads wolf",
+     "it": "Nessuno sa quale investimento vincerà l'anno prossimo. È proprio per questo che si divide il denaro."
+    },
+    {
+     "say": "If you own one company and it fails, you can lose everything.",
+     "visual": "single building collapsing",
+     "it": "Se possiedi una sola azienda e fallisce, puoi perdere tutto."
+    },
+    {
+     "say": "If you own hundreds, one failure is just a bad day.",
+     "visual": "many small buildings city",
+     "it": "Se ne possiedi centinaia, un fallimento è solo una brutta giornata."
+    },
+    {
+     "say": "But ten coins that all fall together are not diversification. They're the same bet, ten times.",
+     "visual": "ten coins falling together dominoes",
+     "it": "Ma dieci monete che scendono tutte insieme non sono diversificazione. Sono la stessa scommessa, dieci volte."
+    },
+    {
+     "say": "It can't remove losses. It makes one single mistake much harder to turn into a disaster.",
+     "visual": "eggs in many baskets",
+     "it": "Non elimina le perdite. Rende molto più difficile che un solo errore diventi un disastro."
+    }
+   ]
+  },
+  "how scammers use fake celebrity videos": {
+   "topic_it": "come i truffatori usano i video falsi dei personaggi famosi",
+   "scenes": [
+    {
+     "say": "That famous billionaire promising to double your crypto? He never said it. The video is fake.",
+     "visual": "fake celebrity video phone scam",
+     "it": "Quel miliardario famoso che promette di raddoppiarti le crypto? Non l'ha mai detto. Il video è falso."
+    },
+    {
+     "say": "Today, AI can copy a face and a voice well enough to fool almost anyone.",
+     "visual": "robot mask face copy",
+     "it": "Oggi l'AI può copiare un volto e una voce abbastanza bene da ingannare quasi chiunque."
+    },
+    {
+     "say": "The trick never changes: send coins first, and get more back. Nobody ever gets more back.",
+     "visual": "coins falling into trap hole",
+     "it": "Il trucco è sempre lo stesso: manda prima le monete e ne riceverai di più. Nessuno ne riceve mai di più."
+    },
+    {
+     "say": "Look for the pressure. A countdown, a live stream, a code to scan right now.",
+     "visual": "countdown clock alarm pressure",
+     "it": "Cerca la fretta: un conto alla rovescia, una diretta, un codice da inquadrare subito."
+    },
+    {
+     "say": "A crypto transfer can't be cancelled. So stop, close the video, and check the official website yourself.",
+     "visual": "stop sign shield wolf security",
+     "it": "Un invio di crypto non si può annullare. Quindi fermati, chiudi il video e controlla da solo il sito ufficiale."
+    }
+   ]
+  },
+  "the difference between price and value": {
+   "topic_it": "la differenza tra prezzo e valore",
+   "scenes": [
+    {
+     "say": "Price is what you pay. Value is what you get. Mixing them up is expensive.",
+     "visual": "price tag scale balance",
+     "it": "Il prezzo è quello che paghi. Il valore è quello che ottieni. Confonderli costa caro."
+    },
+    {
+     "say": "Price changes every second, because it only shows the last deal between a buyer and a seller.",
+     "visual": "buyer seller handshake market",
+     "it": "Il prezzo cambia ogni secondo, perché mostra solo l'ultimo accordo tra chi compra e chi vende."
+    },
+    {
+     "say": "Value moves slowly. It comes from things like profits, real use, or scarcity.",
+     "visual": "slow growing tree roots",
+     "it": "Il valore si muove lentamente. Nasce da cose come gli utili, l'uso reale o la scarsità."
+    },
+    {
+     "say": "A coin that costs one cent isn't cheap. With billions of coins around, it can be very expensive.",
+     "visual": "tiny coin huge pile coins",
+     "it": "Una moneta da un centesimo non è per forza economica. Se ne esistono miliardi, può essere carissima."
+    },
+    {
+     "say": "So before you ask how much it costs, ask what you're really buying.",
+     "visual": "wolf magnifying glass thinking",
+     "it": "Quindi, prima di chiedere quanto costa, chiediti che cosa stai comprando davvero."
+    }
+   ]
+  },
+  "why stablecoins matter for traders": {
+   "topic_it": "perché le stablecoin contano per chi fa trading",
+   "scenes": [
+    {
+     "say": "In a market that never stops moving, some coins are built to stand still.",
+     "visual": "calm water storm around coin",
+     "it": "In un mercato che non sta mai fermo, alcune monete sono fatte per restare ferme."
+    },
+    {
+     "say": "Stablecoins try to stay equal to one dollar, so traders can step aside without leaving crypto.",
+     "visual": "dollar coin anchor stable",
+     "it": "Le stablecoin cercano di valere sempre un dollaro: così chi fa trading può mettersi da parte senza uscire dalle crypto."
+    },
+    {
+     "say": "Most coins are priced against them, so they work like the cash of crypto markets.",
+     "visual": "exchange screen trading pairs cash",
+     "it": "Quasi tutte le monete hanno il prezzo contro una stablecoin: sono un po' i contanti del mercato crypto."
+    },
+    {
+     "say": "But stable doesn't mean safe. In 2022, TerraUSD lost its dollar value in a few days.",
+     "visual": "collapsing tower coin crash",
+     "it": "Ma stabile non vuol dire sicura. Nel 2022 TerraUSD ha perso il valore di un dollaro in pochi giorni."
+    },
+    {
+     "say": "Before holding one, find out what backs it, and who checks those reserves.",
+     "visual": "vault inspection magnifying glass",
+     "it": "Prima di tenerne una, scopri cosa c'è dietro e chi controlla quelle riserve."
+    }
+   ]
+  },
+  "how to think like a long-term investor": {
+   "topic_it": "come ragiona chi investe a lungo termine",
+   "scenes": [
+    {
+     "say": "A long-term investor checks prices less, and sleeps more. Here's how they think.",
+     "visual": "calm wolf sleeping peaceful",
+     "it": "Chi investe a lungo termine guarda meno i prezzi e dorme di più. Ecco come ragiona."
+    },
+    {
+     "say": "They ask: will this still matter in ten years? If they can't answer, they don't buy.",
+     "visual": "road future horizon clock",
+     "it": "Si chiede: tra dieci anni conterà ancora? Se non sa rispondere, non compra."
+    },
+    {
+     "say": "They expect bad years. A falling market is part of the trip, not a surprise.",
+     "visual": "ship sailing storm waves",
+     "it": "Mette in conto gli anni brutti. Un mercato che scende fa parte del viaggio, non è una sorpresa."
+    },
+    {
+     "say": "They write down why they bought. Then fear has to argue with a reason.",
+     "visual": "notebook writing pen plan",
+     "it": "Scrive perché ha comprato. Così la paura deve discutere con un motivo."
+    },
+    {
+     "say": "And they only use money they won't need soon, because time is the one thing you can't rush.",
+     "visual": "hourglass sand time coins",
+     "it": "E usa solo soldi che non gli servono presto, perché il tempo è l'unica cosa che non si può affrettare."
+    }
+   ]
+  },
+  "why liquidity matters more than hype": {
+   "topic_it": "perché la liquidità conta più della moda",
+   "scenes": [
+    {
+     "say": "A coin can be up a lot on your screen, and still be impossible to sell.",
+     "visual": "phone profit locked door",
+     "it": "Una moneta può essere salita tantissimo sullo schermo, ed essere comunque impossibile da vendere."
+    },
+    {
+     "say": "Liquidity means there are enough real buyers and sellers near the current price.",
+     "visual": "busy market crowd buyers sellers",
+     "it": "Liquidità vuol dire che ci sono abbastanza compratori e venditori veri vicino al prezzo di adesso."
+    },
+    {
+     "say": "Without it, your own sale pushes the price down, and you get much less than you expected.",
+     "visual": "heavy weight breaking ice",
+     "it": "Senza, è la tua stessa vendita a spingere giù il prezzo, e ricevi molto meno di quanto pensavi."
+    },
+    {
+     "say": "Hype can disappear overnight. When it does, the exit door gets very small.",
+     "visual": "crowd running small exit door",
+     "it": "La moda può sparire in una notte. E quando succede, la porta d'uscita diventa piccolissima."
+    },
+    {
+     "say": "So look at the trading volume before the price. Getting in is easy. Getting out is the test.",
+     "visual": "volume bars chart wolf looking",
+     "it": "Quindi guarda gli scambi prima del prezzo. Entrare è facile. La prova è uscire."
+    }
+   ]
+  },
+  "what happens when a bank fails": {
+   "topic_it": "cosa succede quando una banca fallisce",
+   "scenes": [
+    {
+     "say": "Banks can fail. It has happened many times. So what happens to your money?",
+     "visual": "bank building cracks clouds",
+     "it": "Le banche possono fallire. È già successo tante volte. E i tuoi soldi?"
+    },
+    {
+     "say": "A bank doesn't keep all deposits in a vault. Most of that money is lent to other people.",
+     "visual": "bank vault loans money flowing",
+     "it": "Una banca non tiene tutti i depositi in cassaforte. Gran parte di quei soldi è prestata ad altre persone."
+    },
+    {
+     "say": "If everyone wants their cash on the same day, even a big bank can run out.",
+     "visual": "long queue people bank doors",
+     "it": "Se tutti vogliono i contanti lo stesso giorno, anche una grande banca può restare senza."
+    },
+    {
+     "say": "That's why deposits are insured: in the European Union, up to one hundred thousand euros per person, per bank.",
+     "visual": "shield protecting coins euro",
+     "it": "Per questo i depositi sono protetti: nell'Unione Europea fino a centomila euro a persona, per ogni banca."
+    },
+    {
+     "say": "Crypto on an exchange usually has no protection like that. Know where your money really sits.",
+     "visual": "exchange screen wallet key",
+     "it": "Le crypto su un exchange di solito non hanno una protezione così. Sappi sempre dove stanno davvero i tuoi soldi."
+    }
+   ]
+  },
+  "how to build a simple crypto routine": {
+   "topic_it": "come crearsi una semplice routine per le crypto",
+   "scenes": [
+    {
+     "say": "Checking the price fifty times a day isn't research. It's stress. Try this instead.",
+     "visual": "stressed person many phone screens",
+     "it": "Guardare il prezzo cinquanta volte al giorno non è studiare. È stress. Prova così."
+    },
+    {
+     "say": "Choose one moment a day to look at the market, for ten minutes, then close the app.",
+     "visual": "clock morning coffee phone",
+     "it": "Scegli un momento al giorno per guardare il mercato: dieci minuti, poi chiudi l'app."
+    },
+    {
+     "say": "Set price alerts, so the market calls you, and not the other way around.",
+     "visual": "phone notification bell alert",
+     "it": "Metti degli avvisi di prezzo: così è il mercato che chiama te, non il contrario."
+    },
+    {
+     "say": "Once a week, read why prices moved, from at least two serious sources.",
+     "visual": "newspaper reading desk glasses",
+     "it": "Una volta a settimana leggi perché i prezzi si sono mossi, da almeno due fonti serie."
+    },
+    {
+     "say": "Once a month, check your security: passwords, codes, and where your coins are.",
+     "visual": "padlock checklist security keys",
+     "it": "Una volta al mese controlla la sicurezza: password, codici e dove sono le tue monete."
+    }
+   ]
+  },
+  "why lithium became so important": {
+   "topic_it": "perché il litio è diventato così importante",
+   "scenes": [
+    {
+     "say": "The lightest metal on Earth is inside your phone, and it changed the whole car industry.",
+     "visual": "battery phone electric car",
+     "it": "Il metallo più leggero del mondo è dentro il tuo telefono, e ha cambiato tutta l'industria dell'auto."
+    },
+    {
+     "say": "Lithium batteries hold a lot of energy and weigh very little. That's why electric cars need them.",
+     "visual": "electric car charging battery",
+     "it": "Le batterie al litio contengono molta energia e pesano poco. Per questo servono alle auto elettriche."
+    },
+    {
+     "say": "But opening a new mine takes years, while demand can grow in months.",
+     "visual": "mine desert trucks digging",
+     "it": "Ma aprire una nuova miniera richiede anni, mentre la domanda può crescere in pochi mesi."
+    },
+    {
+     "say": "So the price can shoot up, then crash when too much lithium arrives at once.",
+     "visual": "roller coaster chart up down",
+     "it": "Così il prezzo può schizzare in alto e poi crollare, quando arriva troppo litio tutto insieme."
+    },
+    {
+     "say": "It's a useful lesson: an important material isn't always an easy investment.",
+     "visual": "wolf thinking raw materials",
+     "it": "È una lezione utile: un materiale importante non è sempre un investimento facile."
+    }
+   ]
+  },
+  "what on-chain data can tell you": {
+   "topic_it": "cosa ti dicono i dati on-chain",
+   "scenes": [
+    {
+     "say": "Imagine a bank where everyone can see every transaction. That's how Bitcoin works.",
+     "visual": "glass bank transparent blockchain",
+     "it": "Immagina una banca dove tutti possono vedere ogni movimento. Bitcoin funziona così."
+    },
+    {
+     "say": "On-chain data shows how many coins move, when, and between which addresses.",
+     "visual": "network nodes connected lines coins",
+     "it": "I dati on-chain mostrano quante monete si muovono, quando, e tra quali indirizzi."
+    },
+    {
+     "say": "If many coins travel to exchanges, some people may be getting ready to sell. May be.",
+     "visual": "coins moving to exchange building",
+     "it": "Se tante monete vanno verso gli exchange, forse qualcuno si prepara a vendere. Forse."
+    },
+    {
+     "say": "Because an address has no name, the same move can have ten different explanations.",
+     "visual": "question marks masked figure address",
+     "it": "Perché un indirizzo non ha un nome, e lo stesso movimento può avere dieci spiegazioni diverse."
+    },
+    {
+     "say": "Use it as one clue among many. It tells you what happened, never what comes next.",
+     "visual": "detective clues board wolf",
+     "it": "Usalo come un indizio tra tanti. Ti dice cosa è successo, mai cosa succederà."
+    }
+   ]
+  },
+  "the power of starting early": {
+   "topic_it": "la forza di iniziare presto",
+   "scenes": [
+    {
+     "say": "In investing, the strongest tool isn't talent or luck. It's time.",
+     "visual": "hourglass clock golden light",
+     "it": "Quando si investe, lo strumento più forte non è il talento o la fortuna. È il tempo."
+    },
+    {
+     "say": "If your money earns something, and you leave it there, next year that gain can earn too.",
+     "visual": "snowball rolling down hill growing",
+     "it": "Se i tuoi soldi rendono qualcosa e li lasci lì, l'anno dopo anche quel guadagno può rendere."
+    },
+    {
+     "say": "It's a snowball. Boring at the start, and much bigger after many years.",
+     "visual": "small plant growing big tree",
+     "it": "È una palla di neve. Noiosa all'inizio, molto più grande dopo tanti anni."
+    },
+    {
+     "say": "Returns are never certain, and some years are negative. Time just gives you more chances to recover.",
+     "visual": "storm then sun road",
+     "it": "I rendimenti non sono mai sicuri, e alcuni anni sono negativi. Il tempo ti dà solo più occasioni per recuperare."
+    },
+    {
+     "say": "And you can start with the safest investment of all: learning how it works.",
+     "visual": "wolf reading books library",
+     "it": "E puoi cominciare dall'investimento più sicuro di tutti: imparare come funziona."
+    }
+   ]
+  },
+  "why you should test small before sending big": {
+   "topic_it": "perché provare con poco prima di inviare tanto",
+   "scenes": [
+    {
+     "say": "One wrong letter in a crypto address, and your money can be gone forever.",
+     "visual": "wrong address mistake phone alarm",
+     "it": "Una lettera sbagliata in un indirizzo crypto, e i tuoi soldi possono sparire per sempre."
+    },
+    {
+     "say": "There's no bank to call, and no undo button.",
+     "visual": "broken telephone empty desk",
+     "it": "Non c'è una banca da chiamare, e non c'è il tasto annulla."
+    },
+    {
+     "say": "So before a big transfer, send a tiny amount and wait until it arrives.",
+     "visual": "small coin traveling between wallets",
+     "it": "Quindi, prima di un invio grande, manda una cifra minuscola e aspetta che arrivi."
+    },
+    {
+     "say": "Check the network too. The right address on the wrong network can still lose your coins.",
+     "visual": "two bridges crossroads network",
+     "it": "Controlla anche la rete. L'indirizzo giusto sulla rete sbagliata può comunque farti perdere le monete."
+    },
+    {
+     "say": "Yes, you pay the fee twice. It's the cheapest insurance in crypto.",
+     "visual": "shield insurance small coin wolf",
+     "it": "Sì, paghi la commissione due volte. È l'assicurazione più economica delle crypto."
+    }
+   ]
+  },
+  "how wars and crises move markets": {
+   "topic_it": "come guerre e crisi muovono i mercati",
+   "scenes": [
+    {
+     "say": "When bad news breaks, markets move before most people finish reading the headline.",
+     "visual": "breaking news newspaper falling chart",
+     "it": "Quando arriva una brutta notizia, i mercati si muovono prima che la gente finisca di leggere il titolo."
+    },
+    {
+     "say": "Investors hate one thing more than bad news: not knowing what happens next.",
+     "visual": "fog road uncertain crowd",
+     "it": "Chi investe odia una cosa più delle brutte notizie: non sapere cosa succederà."
+    },
+    {
+     "say": "Many move toward things they see as safer, like gold or government bonds.",
+     "visual": "gold bars vault safe",
+     "it": "Molti si spostano su ciò che ritengono più sicuro, come l'oro o i titoli di Stato."
+    },
+    {
+     "say": "If the crisis threatens supply, oil and gas can jump very fast.",
+     "visual": "oil barrels pipeline fire",
+     "it": "Se la crisi minaccia le forniture, petrolio e gas possono salire molto in fretta."
+    },
+    {
+     "say": "And the first reaction is often too strong. Deciding in those hours is the hardest moment to be right.",
+     "visual": "wolf calm storm waiting",
+     "it": "E spesso la prima reazione è esagerata. Decidere in quelle ore è il momento più difficile per avere ragione."
+    }
+   ]
+  },
+  "what makes a strong crypto community": {
+   "topic_it": "cosa rende forte una comunità crypto",
+   "scenes": [
+    {
+     "say": "A million followers doesn't mean a strong community. Sometimes it means a lot of bots.",
+     "visual": "robots crowd phones followers",
+     "it": "Un milione di follower non vuol dire una comunità forte. A volte vuol dire tanti robot."
+    },
+    {
+     "say": "A real community asks hard questions, and nobody gets banned for asking.",
+     "visual": "group discussion round table",
+     "it": "Una comunità vera fa domande difficili, e nessuno viene cacciato perché le fa."
+    },
+    {
+     "say": "People talk about what the project does, not only about the price.",
+     "visual": "builders working together tools",
+     "it": "Si parla di cosa fa il progetto, non solo del prezzo."
+    },
+    {
+     "say": "Developers keep building and publishing their work, even when the market is down.",
+     "visual": "developer computer code night",
+     "it": "Gli sviluppatori continuano a costruire e a mostrare il lavoro, anche quando il mercato scende."
+    },
+    {
+     "say": "If the only message is buy now, or you'll miss it, you're not in a community. You're in an advert.",
+     "visual": "megaphone shouting crowd hype",
+     "it": "Se l'unico messaggio è «compra adesso o resti fuori», non sei in una comunità. Sei in una pubblicità."
+    }
+   ]
+  },
+  "why boring investments often win": {
+   "topic_it": "perché gli investimenti noiosi spesso vincono",
+   "scenes": [
+    {
+     "say": "If your investment feels like a movie, you may be paying for the ticket.",
+     "visual": "cinema popcorn exciting chart",
+     "it": "Se il tuo investimento ti emoziona come un film, forse stai pagando il biglietto."
+    },
+    {
+     "say": "Exciting assets attract crowds, and crowds often buy when the price is already high.",
+     "visual": "crowd rushing golden gate",
+     "it": "Ciò che è emozionante attira la folla, e la folla spesso compra quando il prezzo è già alto."
+    },
+    {
+     "say": "Boring ones get less attention. Companies that sell soap or electricity rarely make headlines.",
+     "visual": "soap factory power plant quiet",
+     "it": "Ciò che è noioso riceve meno attenzione. Chi vende sapone o elettricità finisce di rado sui giornali."
+    },
+    {
+     "say": "And fewer trades mean lower fees and fewer mistakes made in a hurry.",
+     "visual": "calm desk tea notebook",
+     "it": "E meno operazioni vogliono dire meno commissioni e meno errori fatti di fretta."
+    },
+    {
+     "say": "Boring doesn't mean safe. It means easier to keep, and that's where many people fail.",
+     "visual": "turtle walking slow race",
+     "it": "Noioso non vuol dire sicuro. Vuol dire più facile da tenere, ed è lì che tanti sbagliano."
+    }
+   ]
+  },
+  "how to avoid fake crypto apps": {
+   "topic_it": "come evitare le app crypto false",
+   "scenes": [
+    {
+     "say": "The app looks perfect. The logo is right. And it's built only to steal your coins.",
+     "visual": "fake app phone thief mask",
+     "it": "L'app sembra perfetta. Il logo è giusto. Ed è fatta solo per rubarti le monete."
+    },
+    {
+     "say": "Fake wallets sometimes even slip into official app stores, so a store isn't enough proof.",
+     "visual": "app store icons warning",
+     "it": "I portafogli falsi a volte entrano perfino negli store ufficiali: quindi lo store non basta come prova."
+    },
+    {
+     "say": "Start from the official website, and follow its link to the app. Never start from an advert.",
+     "visual": "official website computer link shield",
+     "it": "Parti dal sito ufficiale e segui il suo link verso l'app. Mai partire da una pubblicità."
+    },
+    {
+     "say": "Check the developer's name and the number of reviews. A famous wallet with ten reviews is a trap.",
+     "visual": "magnifying glass checking reviews phone",
+     "it": "Controlla il nome di chi l'ha fatta e quante recensioni ha. Un portafoglio famoso con dieci recensioni è una trappola."
+    },
+    {
+     "say": "And if an app asks for your seed phrase to fix a problem, close it. That's the theft.",
+     "visual": "seed phrase paper danger hand",
+     "it": "E se un'app ti chiede la frase segreta per risolvere un problema, chiudila. Il furto è quello."
+    }
+   ]
+  },
+  "how interest rates change house prices": {
+   "topic_it": "come i tassi d'interesse cambiano i prezzi delle case",
+   "scenes": [
+    {
+     "say": "The same house can become too expensive, without its price moving at all.",
+     "visual": "house price tag family worried",
+     "it": "La stessa casa può diventare troppo cara senza che il suo prezzo si muova."
+    },
+    {
+     "say": "Most people buy with a mortgage. When interest rates rise, the monthly payment rises too.",
+     "visual": "mortgage contract calculator house",
+     "it": "Quasi tutti comprano con un mutuo. Quando i tassi salgono, sale anche la rata di ogni mese."
+    },
+    {
+     "say": "So fewer people can afford it, and sellers may have to lower the price.",
+     "visual": "for sale sign empty street",
+     "it": "Così meno persone se la possono permettere, e chi vende a volte deve abbassare il prezzo."
+    },
+    {
+     "say": "When rates fall, the opposite can happen: more buyers, more competition, higher prices.",
+     "visual": "crowd buyers house keys",
+     "it": "Quando i tassi scendono può succedere il contrario: più compratori, più concorrenza, prezzi più alti."
+    },
+    {
+     "say": "It's slow, and every city is different. But rates are the quiet hand behind the market.",
+     "visual": "hand moving city map night",
+     "it": "È un effetto lento, e ogni città è diversa. Ma i tassi sono la mano silenziosa dietro al mercato."
+    }
+   ]
+  },
+  "why patience matters in crypto": {
+   "topic_it": "perché nelle crypto serve pazienza",
+   "scenes": [
+    {
+     "say": "In crypto, doing nothing is often the hardest decision of the day.",
+     "visual": "wolf sitting still calm chart",
+     "it": "Nelle crypto, non fare niente è spesso la decisione più difficile della giornata."
+    },
+    {
+     "say": "Every jump tells you to hurry. But hurry is how people buy the top.",
+     "visual": "people running stairs top mountain",
+     "it": "Ogni salita ti dice di sbrigarti. Ma la fretta è il modo in cui si compra sul massimo."
+    },
+    {
+     "say": "Every trade has a cost, so trading all day means paying all day.",
+     "visual": "coins dropping fees machine",
+     "it": "Ogni operazione ha un costo, quindi fare trading tutto il giorno vuol dire pagare tutto il giorno."
+    },
+    {
+     "say": "Patience isn't holding forever, no matter what. It's waiting for the moment you already planned.",
+     "visual": "calendar plan notebook waiting",
+     "it": "Pazienza non vuol dire tenere per sempre, qualunque cosa succeda. Vuol dire aspettare il momento che avevi già deciso."
+    },
+    {
+     "say": "Some projects never recover. So be patient with your plan, not with a bad choice.",
+     "visual": "crossroads sign wolf deciding",
+     "it": "Alcuni progetti non si riprendono mai. Quindi sii paziente col tuo piano, non con una scelta sbagliata."
+    }
+   ]
+  },
+  "what a stock market correction is": {
+   "topic_it": "che cos'è una correzione di borsa",
+   "scenes": [
+    {
+     "say": "Markets just fell ten percent, and everyone looks scared. There's a name for it: a correction.",
+     "visual": "red stock board worried traders",
+     "it": "La borsa è scesa del dieci per cento e tutti sembrano spaventati. Ha un nome: correzione."
+    },
+    {
+     "say": "It usually means a drop of at least ten percent from a recent high.",
+     "visual": "arrow down chart peak",
+     "it": "Di solito vuol dire un calo di almeno il dieci per cento da un massimo recente."
+    },
+    {
+     "say": "When it reaches twenty percent, people call it a bear market.",
+     "visual": "bear standing chart dark",
+     "it": "Quando arriva al venti per cento, si parla di mercato orso."
+    },
+    {
+     "say": "Corrections are normal. They happen again and again, even during years that end well.",
+     "visual": "waves sea up and down",
+     "it": "Le correzioni sono normali. Tornano di continuo, anche negli anni che finiscono bene."
+    },
+    {
+     "say": "Nobody knows on day one if it will stop there. So decide your plan before the fall, not during it.",
+     "visual": "umbrella before rain plan",
+     "it": "Il primo giorno nessuno sa se si fermerà lì. Quindi decidi il piano prima della caduta, non durante."
+    }
+   ]
+  },
+  "how to set a stop loss you won't regret": {
+   "topic_it": "come mettere uno stop loss senza pentirsene",
+   "scenes": [
+    {
+     "say": "Most stop losses don't fail because of the market. They fail because of where you put them.",
+     "visual": "target arrow missing chart",
+     "it": "Molti stop loss non falliscono per colpa del mercato. Falliscono per dove li metti."
+    },
+    {
+     "say": "A stop loss is an order that sells for you if the price falls to a level you chose.",
+     "visual": "safety net falling catch",
+     "it": "Lo stop loss è un ordine che vende per te se il prezzo scende a un livello scelto da te."
+    },
+    {
+     "say": "Too close, and a normal wiggle throws you out. Too far, and it no longer protects you.",
+     "visual": "ruler distance measuring chart",
+     "it": "Troppo vicino, e una normale oscillazione ti butta fuori. Troppo lontano, e non ti protegge più."
+    },
+    {
+     "say": "A common idea is to place it below a price where the market turned several times before.",
+     "visual": "floor support chart line",
+     "it": "Un'idea comune è metterlo sotto un prezzo dove il mercato è già rimbalzato più volte."
+    },
+    {
+     "say": "And remember: in a fast crash, you may sell lower than planned. It limits damage. It doesn't erase risk.",
+     "visual": "fast falling elevator warning",
+     "it": "E ricorda: in un crollo veloce puoi vendere più in basso del previsto. Limita i danni, non cancella il rischio."
+    }
+   ]
+  },
+  "why gold miners move more than gold": {
+   "topic_it": "perché le miniere d'oro si muovono più dell'oro",
+   "scenes": [
+    {
+     "say": "When gold moves a little, gold mining companies often move a lot. Here's why.",
+     "visual": "gold mine workers cart gold",
+     "it": "Quando l'oro si muove di poco, le aziende che lo estraggono spesso si muovono di tanto. Ecco perché."
+    },
+    {
+     "say": "Say it costs a mine one thousand to dig one ounce, and gold sells at fifteen hundred.",
+     "visual": "gold ounce scale costs digging",
+     "it": "Mettiamo che a una miniera estrarre un'oncia costi mille, e che l'oro si venda a millecinquecento."
+    },
+    {
+     "say": "Profit: five hundred. Now gold rises ten percent. The profit becomes six hundred and fifty.",
+     "visual": "calculator growing pile gold",
+     "it": "Guadagno: cinquecento. Ora l'oro sale del dieci per cento. Il guadagno diventa seicentocinquanta."
+    },
+    {
+     "say": "Gold moved ten percent. The profit moved thirty. And it works exactly the same on the way down.",
+     "visual": "seesaw big small weight",
+     "it": "L'oro si è mosso del dieci per cento. Il guadagno del trenta. E in discesa funziona allo stesso modo."
+    },
+    {
+     "say": "Add strikes, accidents and rising costs, and you see it: a gold miner is a company, not a gold bar.",
+     "visual": "mine accident storm helmet",
+     "it": "Aggiungi scioperi, incidenti e costi che salgono, e lo capisci: una miniera è un'azienda, non un lingotto."
+    }
+   ]
+  },
+  "why the first rule of crypto is security": {
+   "topic_it": "perché la prima regola delle crypto è la sicurezza",
+   "scenes": [
+    {
+     "say": "You can pick the perfect coin and still lose everything, because of one weak password.",
+     "visual": "weak lock broken thief night",
+     "it": "Puoi scegliere la moneta perfetta e perdere tutto lo stesso, per colpa di una password debole."
+    },
+    {
+     "say": "In crypto, you are your own bank. That also means you are your own security guard.",
+     "visual": "guard wolf bank vault",
+     "it": "Nelle crypto la banca sei tu. Quindi anche la guardia sei tu."
+    },
+    {
+     "say": "Use a different password for every account, and turn on the codes from an authenticator app.",
+     "visual": "phone authentication code lock",
+     "it": "Usa una password diversa per ogni account, e attiva i codici di un'app di autenticazione."
+    },
+    {
+     "say": "Write your seed phrase on paper. No photos, no cloud, no messages.",
+     "visual": "paper pen seed phrase safe",
+     "it": "Scrivi la frase segreta su carta. Niente foto, niente cloud, niente messaggi."
+    },
+    {
+     "say": "And nobody honest will ever ask you for it. Not support, not a friend, not a famous person.",
+     "visual": "hand stop scammer phone",
+     "it": "E nessuna persona onesta te la chiederà mai. Né l'assistenza, né un amico, né un personaggio famoso."
+    }
+   ]
+  },
+  "how to read a company's balance sheet simply": {
+   "topic_it": "come leggere il bilancio di un'azienda in modo semplice",
+   "scenes": [
+    {
+     "say": "A balance sheet looks scary. But it answers one simple question: is this company healthy?",
+     "visual": "doctor stethoscope company building",
+     "it": "Il bilancio di un'azienda fa paura. Ma risponde a una domanda semplice: sta bene o no?"
+    },
+    {
+     "say": "On one side, what it owns: cash, buildings, products. Those are the assets.",
+     "visual": "factory cash boxes products",
+     "it": "Da una parte c'è quello che possiede: soldi, edifici, prodotti. È l'attivo."
+    },
+    {
+     "say": "On the other side, what it owes: loans and bills. Those are the liabilities.",
+     "visual": "bills loans papers desk",
+     "it": "Dall'altra c'è quello che deve: prestiti e fatture. È il passivo."
+    },
+    {
+     "say": "Take what it owns, subtract what it owes, and you get the part that belongs to the owners.",
+     "visual": "scale balance subtraction coins",
+     "it": "Prendi quello che possiede, togli quello che deve, e ottieni la parte che resta ai proprietari."
+    },
+    {
+     "say": "Then compare two or three years. One photo tells you little. The direction tells you a lot.",
+     "visual": "photo frames timeline arrow",
+     "it": "Poi confronta due o tre anni. Una foto dice poco. La direzione dice molto."
+    }
+   ]
+  },
+  "what a market cycle top looks like": {
+   "topic_it": "com'è fatto il massimo di un ciclo di mercato",
+   "scenes": [
+    {
+     "say": "The top of a market never feels dangerous. It feels like the best day ever.",
+     "visual": "party fireworks golden chart top",
+     "it": "Il punto più alto di un mercato non sembra mai pericoloso. Sembra il giorno più bello di sempre."
+    },
+    {
+     "say": "People who never cared about investing start giving advice. Everyone seems to be winning.",
+     "visual": "crowd friends talking phones coins",
+     "it": "Chi non si è mai interessato di investimenti comincia a dare consigli. Sembra che tutti stiano vincendo."
+    },
+    {
+     "say": "Risky projects rise the fastest, and asking questions makes you look foolish.",
+     "visual": "rocket small coins clown",
+     "it": "I progetti più rischiosi salgono più in fretta, e chi fa domande passa per ingenuo."
+    },
+    {
+     "say": "But here's the honest part: you only know it was the top after it's gone.",
+     "visual": "mountain peak behind fog",
+     "it": "Ma ecco la parte onesta: capisci che era il massimo solo quando è passato."
+    },
+    {
+     "say": "Nobody can call it. So decide when the market is calm how much risk you can carry.",
+     "visual": "wolf calm desk planning",
+     "it": "Nessuno può indovinarlo. Quindi decidi quando il mercato è calmo quanto rischio puoi sopportare."
+    }
+   ]
+  },
+  "why emerging markets are so volatile": {
+   "topic_it": "perché i mercati emergenti si muovono così tanto",
+   "scenes": [
+    {
+     "say": "Some countries grow faster than others, and their markets still crash harder. Why?",
+     "visual": "world map growing city skyline",
+     "it": "Alcuni Paesi crescono più in fretta degli altri, eppure le loro borse crollano di più. Perché?"
+    },
+    {
+     "say": "A lot of the money there comes from foreign investors, and it can leave very quickly.",
+     "visual": "airplanes money leaving country",
+     "it": "Molti dei soldi arrivano da investitori stranieri, e possono andarsene molto in fretta."
+    },
+    {
+     "say": "Their currencies can fall too, so you can lose twice: on the stock and on the exchange rate.",
+     "visual": "currency exchange board falling",
+     "it": "Anche le loro valute possono scendere: così puoi perdere due volte, sull'azione e sul cambio."
+    },
+    {
+     "say": "Many depend on a few exports, like oil, copper or coffee. One bad price hurts everyone.",
+     "visual": "coffee oil copper ship export",
+     "it": "Molti dipendono da poche esportazioni, come petrolio, rame o caffè. Un prezzo che crolla fa male a tutti."
+    },
+    {
+     "say": "Higher growth, higher uncertainty. The second half of that sentence is the one people forget.",
+     "visual": "seesaw risk growth wolf",
+     "it": "Più crescita, più incertezza. La seconda metà della frase è quella che tutti dimenticano."
+    }
+   ]
+  },
+  "what to check before joining a crypto project": {
+   "topic_it": "cosa controllare prima di entrare in un progetto crypto",
+   "scenes": [
+    {
+     "say": "Five minutes of checking can save you from the worst investment of your life.",
+     "visual": "checklist clock magnifying glass",
+     "it": "Cinque minuti di controlli possono salvarti dal peggior investimento della tua vita."
+    },
+    {
+     "say": "Who's behind it? Look for real names, with a history you can verify.",
+     "visual": "people silhouettes identity question",
+     "it": "Chi c'è dietro? Cerca nomi veri, con una storia che puoi verificare."
+    },
+    {
+     "say": "Who holds the coins? If a few wallets own most of them, a few people control the price.",
+     "visual": "few hands holding many coins",
+     "it": "Chi ha le monete? Se pochi portafogli ne hanno la maggior parte, poche persone controllano il prezzo."
+    },
+    {
+     "say": "Can you sell it? Some fake tokens let you buy, and then block the exit.",
+     "visual": "locked gate coin trap",
+     "it": "Puoi rivenderla? Alcuni token falsi ti fanno comprare e poi bloccano l'uscita."
+    },
+    {
+     "say": "And does it solve a real problem? If nobody can explain it simply, walk away.",
+     "visual": "puzzle pieces solution walking away",
+     "it": "E risolve un problema vero? Se nessuno te lo sa spiegare in modo semplice, lascia stare."
+    }
+   ]
+  },
+  "how to protect your money from inflation": {
+   "topic_it": "come difendere i tuoi soldi dall'inflazione",
+   "scenes": [
+    {
+     "say": "Your money can shrink while it sits perfectly still. That's inflation.",
+     "visual": "melting ice coins shrinking",
+     "it": "I tuoi soldi possono rimpicciolirsi restando fermi. È l'inflazione."
+    },
+    {
+     "say": "If prices rise three percent in a year, the same cash buys about three percent less.",
+     "visual": "shopping cart prices rising",
+     "it": "Se in un anno i prezzi salgono del tre per cento, con gli stessi soldi compri circa il tre per cento in meno."
+    },
+    {
+     "say": "Some people use savings that pay interest, some use inflation-linked bonds, shares or gold.",
+     "visual": "gold bonds savings choices table",
+     "it": "C'è chi usa risparmi che pagano interessi, chi titoli legati all'inflazione, azioni oppure oro."
+    },
+    {
+     "say": "None of them is a perfect shield. Every one can lose value, especially in the short term.",
+     "visual": "cracked shield rain wolf",
+     "it": "Nessuno è uno scudo perfetto. Ognuno può perdere valore, soprattutto nel breve periodo."
+    },
+    {
+     "say": "So keep cash for what you need soon, and think about inflation for the rest.",
+     "visual": "two jars short long term",
+     "it": "Quindi tieni i contanti per quello che ti serve presto, e pensa all'inflazione per il resto."
+    }
+   ]
+  },
+  "why hype coins crash so hard": {
+   "topic_it": "perché le monete di moda crollano così forte",
+   "scenes": [
+    {
+     "say": "Hype coins don't fall slowly. They fall like an elevator with no cable.",
+     "visual": "elevator falling coin crash",
+     "it": "Le monete di moda non scendono piano. Cadono come un ascensore senza cavo."
+    },
+    {
+     "say": "On the way up, the only reason to buy is that other people are buying.",
+     "visual": "crowd chain following each other",
+     "it": "In salita, l'unico motivo per comprare è che stanno comprando gli altri."
+    },
+    {
+     "say": "So when new buyers stop arriving, there's nothing left to hold the price.",
+     "visual": "empty room spotlight lonely coin",
+     "it": "Così, quando non arrivano più nuovi compratori, non resta niente a tenere su il prezzo."
+    },
+    {
+     "say": "The first people in often sell to the last people in. You rarely know which one you are.",
+     "visual": "musical chairs game last person",
+     "it": "Spesso i primi arrivati vendono agli ultimi arrivati. E tu di rado sai quale dei due sei."
+    },
+    {
+     "say": "If you hear about it everywhere, ask yourself: who still has to buy after me?",
+     "visual": "wolf thinking question loudspeakers",
+     "it": "Se ne senti parlare dappertutto, chiediti: dopo di me, chi deve ancora comprare?"
+    }
+   ]
   }
  },
  "promo": {
-  "what a vcriptov signal looks like": {
+  "tap a candle and see the news behind it": {
    "scenes": [
     {
-     "say": "Ever wondered what a VcriptoV signal actually looks like?",
-     "visual": "phone notification signal wolf curious",
-     "it": "Ti sei mai chiesto com'è fatto davvero un segnale di VcriptoV?"
+     "say": "Why did the price jump at that exact moment? Tap the candle, and find out.",
+     "visual": "finger tapping candle chart phone",
+     "it": "Perché il prezzo è saltato proprio in quel momento? Tocca la candela e scoprilo."
     },
     {
-     "say": "Each signal shows the coin, the entry price, a stop loss and a take profit.",
-     "visual": "trading chart entry stop loss take profit",
-     "it": "Ogni segnale mostra la moneta, il prezzo di entrata, uno stop loss e un take profit."
+     "say": "VcriptoV looks for the news of that moment, and counts how many trusted outlets confirm it.",
+     "visual": "newspapers checking magnifying glass",
+     "it": "VcriptoV cerca le notizie di quel momento e conta quante testate affidabili le confermano."
     },
     {
-     "say": "It arrives on Telegram and on your dashboard, with two buttons: invest, or don't invest.",
-     "visual": "phone telegram two buttons choice",
-     "it": "Arriva su Telegram e nella tua dashboard, con due pulsanti: investi, o non investire."
+     "say": "Below, you see what the real market numbers said. It's free, once your exchange is connected.",
+     "visual": "numbers screen data chart",
+     "it": "Sotto vedi cosa dicevano i numeri veri del mercato. È gratis, una volta collegato il tuo exchange."
     },
     {
-     "say": "VcriptoV analyzes the market, but you always decide. Signals are analyses, not certainties.",
-     "visual": "wolf thinking decision calm",
-     "it": "VcriptoV analizza il mercato, ma decidi sempre tu. I segnali sono analisi, non certezze."
+     "say": "No guessing, no rumors. Just what happened, and who reported it.",
+     "visual": "calm wolf reading newspaper",
+     "it": "Niente ipotesi, niente voci. Solo cosa è successo, e chi l'ha scritto."
+    }
+   ]
+  },
+  "ceilings and floors on gold too": {
+   "scenes": [
+    {
+     "say": "Gold has a memory. Some prices stopped it again and again.",
+     "visual": "gold bars chart line",
+     "it": "L'oro ha memoria. Alcuni prezzi l'hanno fermato più e più volte."
+    },
+    {
+     "say": "VcriptoV finds those prices from real daily candles: ceilings above, floors below.",
+     "visual": "ceiling floor room chart",
+     "it": "VcriptoV trova quei prezzi dalle candele giornaliere vere: tetti sopra, pavimenti sotto."
+    },
+    {
+     "say": "Not only gold. Silver, platinum, copper, oil, and the biggest cryptocurrencies too.",
+     "visual": "silver copper oil barrels metals",
+     "it": "Non solo l'oro. Anche argento, platino, rame, petrolio e le crypto più grandi."
+    },
+    {
+     "say": "A level isn't a forecast: the price can break it at any time. But now you know where to look.",
+     "visual": "wolf looking horizon binoculars",
+     "it": "Un livello non è una previsione: il prezzo può romperlo in ogni momento. Ma ora sai dove guardare."
+    }
+   ]
+  },
+  "the dashboard": {
+   "scenes": [
+    {
+     "say": "Prices in one app, orders in another, balance in a third. Sound familiar?",
+     "visual": "many phones confused desk",
+     "it": "I prezzi in un'app, gli ordini in un'altra, il saldo in una terza. Ti suona familiare?"
+    },
+    {
+     "say": "VcriptoV puts them on one screen, connected to your own exchange account.",
+     "visual": "dashboard computer screen charts",
+     "it": "VcriptoV li mette in una sola schermata, collegata al tuo conto sull'exchange."
+    },
+    {
+     "say": "You see your balance, the market at a glance, and your orders.",
+     "visual": "phone balance market overview",
+     "it": "Vedi il saldo, il mercato a colpo d'occhio e i tuoi ordini."
+    },
+    {
+     "say": "Your money never moves here. It stays on your exchange, where it already is.",
+     "visual": "vault safe key exchange",
+     "it": "I tuoi soldi non si spostano qui. Restano sul tuo exchange, dove sono già."
+    }
+   ]
+  },
+  "learning without real money": {
+   "scenes": [
+    {
+     "say": "You can learn how markets work without risking a single cent.",
+     "visual": "student desk learning chart",
+     "it": "Puoi imparare come funzionano i mercati senza rischiare un centesimo."
+    },
+    {
+     "say": "On VcriptoV, the journal, the podcast and the crypto prices are open to everyone.",
+     "visual": "newspaper podcast headphones phone",
+     "it": "Su VcriptoV il giornale, il podcast e i prezzi delle crypto sono aperti a tutti."
+    },
+    {
+     "say": "No account, no card. Just read, listen, and look at real data.",
+     "visual": "open door books light",
+     "it": "Senza account, senza carta. Leggi, ascolta e guarda dati veri."
+    },
+    {
+     "say": "Real trading is off by default. It starts only if you switch it on yourself.",
+     "visual": "switch off button hand",
+     "it": "Il trading reale è spento di base. Parte solo se lo accendi tu."
+    }
+   ]
+  },
+  "setup in a few minutes": {
+   "scenes": [
+    {
+     "say": "No coding, no manuals, no calls with a salesman.",
+     "visual": "simple steps phone calm",
+     "it": "Niente programmazione, niente manuali, nessun venditore al telefono."
+    },
+    {
+     "say": "Step one: sign up free with your email. You don't need a card.",
+     "visual": "email phone sign up",
+     "it": "Primo passo: iscriviti gratis con la tua email. Non serve la carta."
+    },
+    {
+     "say": "Step two: connect your exchange with a key you create yourself, following the guide.",
+     "visual": "key connecting exchange guide",
+     "it": "Secondo passo: collega il tuo exchange con una chiave che crei tu, seguendo la guida."
+    },
+    {
+     "say": "Step three: open a chart on VcriptoV and look around. Nothing is ever bought unless you decide it.",
+     "visual": "chart phone exploring wolf",
+     "it": "Terzo passo: apri un grafico su VcriptoV e guardati intorno. Niente viene mai comprato se non lo decidi tu."
+    }
+   ]
+  },
+  "the podcast": {
+   "scenes": [
+    {
+     "say": "Crypto explained while you walk the dog. No charts, no jargon.",
+     "visual": "walking dog headphones park",
+     "it": "Le crypto spiegate mentre porti a spasso il cane. Niente grafici, niente parole difficili."
+    },
+    {
+     "say": "It's called Crypto Made Clear, the podcast by VcriptoV, in English.",
+     "visual": "podcast microphone studio",
+     "it": "Si chiama Crypto Made Clear, il podcast di VcriptoV, in inglese."
+    },
+    {
+     "say": "Mining, leverage, common mistakes, scams: one topic per episode, in plain words.",
+     "visual": "microphone two voices talking",
+     "it": "Mining, leva, errori comuni, truffe: un argomento a puntata, con parole semplici."
+    },
+    {
+     "say": "You find it on Spotify and on the website. It's free, and you don't need an account.",
+     "visual": "phone spotify listening free",
+     "it": "Lo trovi su Spotify e sul sito. È gratis, e non serve un account."
+    }
+   ]
+  },
+  "the daily articles": {
+   "scenes": [
+    {
+     "say": "How many crypto headlines did you read this week that turned out to be noise?",
+     "visual": "newspapers flying noise headlines",
+     "it": "Quanti titoli sulle crypto hai letto questa settimana che poi erano solo rumore?"
+    },
+    {
+     "say": "The news in the VcriptoV journal is confirmed by several outlets.",
+     "visual": "newspaper stack verified check",
+     "it": "Le notizie del giornale di VcriptoV sono confermate da più testate."
+    },
+    {
+     "say": "And it's explained simply: what happened, and why it matters.",
+     "visual": "teacher explaining board simple",
+     "it": "E sono spiegate in modo semplice: cosa è successo, e perché conta."
+    },
+    {
+     "say": "Crypto, gold and other commodities. Free to read, even without an account.",
+     "visual": "gold crypto newspaper reading",
+     "it": "Crypto, oro e altre materie prime. Si legge gratis, anche senza account."
+    }
+   ]
+  },
+  "honesty: levels can break": {
+   "scenes": [
+    {
+     "say": "Let's be honest about our own tool: sometimes it doesn't hold.",
+     "visual": "broken floor crack honest",
+     "it": "Siamo onesti sul nostro strumento: a volte non tiene."
+    },
+    {
+     "say": "VcriptoV shows the prices where a market turned several times before.",
+     "visual": "chart bounce line levels",
+     "it": "VcriptoV mostra i prezzi dove un mercato si è già girato più volte."
+    },
+    {
+     "say": "But the past isn't a promise. Any floor can break, and any ceiling can fall.",
+     "visual": "breaking glass ceiling",
+     "it": "Ma il passato non è una promessa. Ogni pavimento può rompersi, e ogni tetto può cedere."
+    },
+    {
+     "say": "That's why we show how many times each level worked, and why you always decide.",
+     "visual": "numbers counter wolf deciding",
+     "it": "Per questo mostriamo quante volte ogni livello è stato toccato, e per questo decidi sempre tu."
+    }
+   ]
+  },
+  "install it like an app": {
+   "scenes": [
+    {
+     "say": "You don't need an app store to have VcriptoV on your phone.",
+     "visual": "phone home screen icon",
+     "it": "Non ti serve uno store per avere VcriptoV sul telefono."
+    },
+    {
+     "say": "Open the website in your browser, and choose add to home screen. On iPhone, it's under share.",
+     "visual": "finger tapping share button phone",
+     "it": "Apri il sito nel browser e scegli aggiungi alla schermata Home. Su iPhone è sotto condividi."
+    },
+    {
+     "say": "Now it opens like any other app, full screen.",
+     "visual": "phone full screen app",
+     "it": "Ora si apre come una qualsiasi app, a tutto schermo."
+    },
+    {
+     "say": "Turn on notifications, and it can tell you when a price you follow gets close to a level.",
+     "visual": "notification bell phone alert",
+     "it": "Attiva le notifiche, e ti avvisa quando un prezzo che segui si avvicina a un livello."
+    }
+   ]
+  },
+  "a plan before every trade: where the floor and the ceiling are": {
+   "scenes": [
+    {
+     "say": "Before you buy anything, you should know two prices.",
+     "visual": "two signs up down chart",
+     "it": "Prima di comprare qualsiasi cosa, dovresti conoscere due prezzi."
+    },
+    {
+     "say": "The floor: where the price bounced in the past. If it breaks, your idea may be wrong.",
+     "visual": "floor support bounce ball",
+     "it": "Il pavimento: dove il prezzo in passato è rimbalzato. Se si rompe, forse la tua idea era sbagliata."
+    },
+    {
+     "say": "The ceiling: where it was pushed back. That's where the climb gets harder.",
+     "visual": "ceiling wall climbing hard",
+     "it": "Il tetto: dove è stato respinto. È lì che salire diventa più difficile."
+    },
+    {
+     "say": "VcriptoV finds both from real daily candles. The plan, and the decision, stay yours.",
+     "visual": "notebook plan chart wolf",
+     "it": "VcriptoV trova tutti e due dalle candele giornaliere vere. Il piano, e la decisione, restano tuoi."
+    }
+   ]
+  },
+  "the buying plan: a little every month": {
+   "scenes": [
+    {
+     "say": "Trying to guess the perfect day to buy? Almost nobody can.",
+     "visual": "calendar dart guessing",
+     "it": "Provi a indovinare il giorno perfetto per comprare? Quasi nessuno ci riesce."
+    },
+    {
+     "say": "A buying plan does something simpler: the same small amount, on the day you choose.",
+     "visual": "calendar coins monthly saving",
+     "it": "Un piano di accumulo fa una cosa più semplice: la stessa piccola cifra, nel giorno che scegli tu."
+    },
+    {
+     "say": "On VcriptoV it runs on your own Bybit account, and never spends more than the limit you set.",
+     "visual": "limit gauge safe phone",
+     "it": "Su VcriptoV lavora sul tuo conto Bybit, e non spende mai più del limite che metti tu."
+    },
+    {
+     "say": "You can pause it anytime. And remember: prices can fall, even with a plan.",
+     "visual": "pause button falling rain",
+     "it": "Puoi metterlo in pausa quando vuoi. E ricorda: i prezzi possono scendere, anche con un piano."
+    }
+   ]
+  },
+  "it speaks your language": {
+   "scenes": [
+    {
+     "say": "Finance is hard enough. It shouldn't also be in a language you don't speak.",
+     "visual": "dictionary confused books",
+     "it": "La finanza è già difficile. Non dovrebbe anche essere in una lingua che non parli."
+    },
+    {
+     "say": "VcriptoV works in fourteen languages, from Spanish to Japanese.",
+     "visual": "world flags globe languages",
+     "it": "VcriptoV funziona in quattordici lingue, dallo spagnolo al giapponese."
+    },
+    {
+     "say": "Tap the language button at the top, pick yours, and the website changes.",
+     "visual": "phone language button tap",
+     "it": "Tocca il tasto della lingua in alto, scegli la tua, e il sito cambia."
+    },
+    {
+     "say": "Because understanding what you're doing with your money shouldn't be a privilege.",
+     "visual": "people reading together light",
+     "it": "Perché capire cosa fai con i tuoi soldi non dovrebbe essere un privilegio."
+    }
+   ]
+  },
+  "live prices": {
+   "scenes": [
+    {
+     "say": "A screenshot of a price is already old.",
+     "visual": "old photo phone price",
+     "it": "La foto di un prezzo è già vecchia."
+    },
+    {
+     "say": "On VcriptoV you can open the crypto prices of right now, without an account.",
+     "visual": "live price board screen",
+     "it": "Su VcriptoV puoi aprire i prezzi delle crypto di adesso, senza account."
+    },
+    {
+     "say": "Every big coin has its own page, with the trend and the levels from real data.",
+     "visual": "coins pages list bitcoin",
+     "it": "Ogni moneta importante ha la sua pagina, con la tendenza e i livelli presi da dati veri."
+    },
+    {
+     "say": "No pop-up telling you to buy. Just numbers, and you decide what they mean.",
+     "visual": "calm numbers wolf looking",
+     "it": "Nessuno che ti dice di comprare. Solo numeri, e decidi tu cosa significano."
+    }
+   ]
+  },
+  "the partner program for creators": {
+   "scenes": [
+    {
+     "say": "Do you talk about money or crypto online, and you're tired of promoting things you don't trust?",
+     "visual": "creator camera phone tired",
+     "it": "Parli di soldi o di crypto online e sei stanco di promuovere cose di cui non ti fidi?"
+    },
+    {
+     "say": "VcriptoV has a partner program for creators, small ones too.",
+     "visual": "creators group handshake",
+     "it": "VcriptoV ha un programma per i creator, anche piccoli."
+    },
+    {
+     "say": "You get your own link and a page where you can see the real numbers.",
+     "visual": "statistics page laptop link",
+     "it": "Hai un tuo link e una pagina dove vedi i numeri veri."
+    },
+    {
+     "say": "Earnings are never certain, and we say it clearly. Open the page Earn with us and read how it works.",
+     "visual": "reading contract honest desk",
+     "it": "I guadagni non sono mai sicuri, e lo diciamo chiaramente. Apri la pagina Guadagna con noi e leggi come funziona."
+    }
+   ]
+  },
+  "real people for support": {
+   "scenes": [
+    {
+     "say": "Stuck on a key, a code, or an email that never arrived?",
+     "visual": "confused person computer problem",
+     "it": "Bloccato con una chiave, un codice o un'email mai arrivata?"
+    },
+    {
+     "say": "Write to VcriptoV by email or on WhatsApp, and a real person reads your message.",
+     "visual": "support chat headset person",
+     "it": "Scrivi a VcriptoV per email o su WhatsApp: il tuo messaggio lo legge una persona vera."
+    },
+    {
+     "say": "Found a bug? Tell us. If we confirm it, you get free credits.",
+     "visual": "bug magnifying glass gift",
+     "it": "Hai trovato un errore? Dillo. Se lo confermiamo, ricevi crediti gratis."
+    },
+    {
+     "say": "One thing we'll never ask for: your exchange password, or your seed phrase.",
+     "visual": "stop hand password shield",
+     "it": "Una cosa non te la chiederemo mai: la password del tuo exchange o la tua frase segreta."
+    }
+   ]
+  },
+  "which exchanges work with vcriptov": {
+   "scenes": [
+    {
+     "say": "Which exchange do you need for VcriptoV? Right now, one of these two.",
+     "visual": "two doors choice wolf",
+     "it": "Quale exchange ti serve per VcriptoV? Oggi, uno di questi due."
+    },
+    {
+     "say": "Bybit, if you only want crypto.",
+     "visual": "crypto coins exchange phone",
+     "it": "Bybit, se vuoi solo le crypto."
+    },
+    {
+     "say": "Capital.com, if you also want gold, silver or oil. There you trade CFDs, which are complex and high risk.",
+     "visual": "gold silver oil warning sign",
+     "it": "Capital.com, se vuoi anche oro, argento o petrolio. Lì si usano i CFD, che sono complicati e ad alto rischio."
+    },
+    {
+     "say": "Either way, the account is yours, the money stays there, and VcriptoV can't withdraw it.",
+     "visual": "vault key owner safe",
+     "it": "In tutti e due i casi il conto è tuo, i soldi restano lì, e VcriptoV non può prelevarli."
+    }
+   ]
+  },
+  "who is the wolf": {
+   "scenes": [
+    {
+     "say": "Why is there a wolf in every video? Because wolves don't run after every noise.",
+     "visual": "wolf standing calm forest",
+     "it": "Perché c'è un lupo in ogni video? Perché i lupi non corrono dietro a ogni rumore."
+    },
+    {
+     "say": "They watch, they wait, and they move when there's a reason.",
+     "visual": "wolf watching night eyes",
+     "it": "Osservano, aspettano, e si muovono quando c'è un motivo."
+    },
+    {
+     "say": "That's the idea behind VcriptoV: calm, careful, never gambling.",
+     "visual": "wolf desk charts calm",
+     "it": "È l'idea di VcriptoV: calma, attenzione, mai azzardo."
+    },
+    {
+     "say": "Real data first, then your decision. The wolf only shows you where to look.",
+     "visual": "wolf pointing chart",
+     "it": "Prima i dati veri, poi la tua decisione. Il lupo ti mostra solo dove guardare."
+    }
+   ]
+  },
+  "data doesn't panic": {
+   "scenes": [
+    {
+     "say": "At three in the morning, fear makes terrible decisions. Data doesn't.",
+     "visual": "night bed phone fear",
+     "it": "Alle tre di notte la paura prende decisioni terribili. I dati no."
+    },
+    {
+     "say": "When a price falls, VcriptoV shows how far the next floor is, from real daily candles.",
+     "visual": "chart falling floor distance",
+     "it": "Quando un prezzo scende, VcriptoV ti mostra quanto è lontano il prossimo pavimento, dalle candele vere."
+    },
+    {
+     "say": "It also shows which news came out, and how many outlets confirm it.",
+     "visual": "news papers confirm check",
+     "it": "E ti mostra quali notizie sono uscite, e quante testate le confermano."
+    },
+    {
+     "say": "It won't tell you the future. It helps you look at facts before you act.",
+     "visual": "wolf calm facts table",
+     "it": "Non ti dice il futuro. Ti aiuta a guardare i fatti prima di agire."
+    }
+   ]
+  },
+  "you are always in control": {
+   "scenes": [
+    {
+     "say": "Would you give a stranger the key to your safe? Neither would we.",
+     "visual": "safe key stranger door",
+     "it": "Daresti a uno sconosciuto la chiave della tua cassaforte? Nemmeno noi."
+    },
+    {
+     "say": "With VcriptoV, your money stays on your own exchange. We never hold it, and can't withdraw it.",
+     "visual": "vault exchange shield money",
+     "it": "Con VcriptoV i tuoi soldi restano sul tuo exchange. Non li teniamo noi, e non possiamo prelevarli."
+    },
+    {
+     "say": "Real trading is off until you turn it on, and you confirm your orders.",
+     "visual": "switch hand confirm button",
+     "it": "Il trading reale è spento finché non lo accendi tu, e gli ordini li confermi tu."
+    },
+    {
+     "say": "Changed your mind? Delete the key on your exchange, and the connection is over.",
+     "visual": "cutting cable disconnect key",
+     "it": "Hai cambiato idea? Cancella la chiave sul tuo exchange, e il collegamento finisce."
+    }
+   ]
+  },
+  "made for beginners": {
+   "scenes": [
+    {
+     "say": "Most trading apps look like the cockpit of an airplane.",
+     "visual": "airplane cockpit buttons confusing",
+     "it": "La maggior parte delle app di trading sembra la cabina di un aereo."
+    },
+    {
+     "say": "VcriptoV starts from simple words: ceiling, floor, news, price.",
+     "visual": "simple blocks words board",
+     "it": "VcriptoV parte da parole semplici: tetto, pavimento, notizia, prezzo."
+    },
+    {
+     "say": "Don't know a term? There's a glossary, and an AI assistant that answers in plain language.",
+     "visual": "robot assistant chat question",
+     "it": "Non conosci una parola? C'è un glossario, e un assistente AI che risponde in modo semplice."
+    },
+    {
+     "say": "Simple doesn't mean safe, though: crypto is risky. Start by learning, not by buying.",
+     "visual": "wolf student learning book",
+     "it": "Semplice però non vuol dire sicuro: le crypto sono rischiose. Comincia imparando, non comprando."
+    }
+   ]
+  },
+  "how your keys stay safe": {
+   "scenes": [
+    {
+     "say": "An API key is like a key to your house. So which door does it open?",
+     "visual": "house key door lock",
+     "it": "Una chiave API è come la chiave di casa. Quindi: quale porta apre?"
+    },
+    {
+     "say": "For VcriptoV you create one that can read and trade, never withdraw.",
+     "visual": "key shield no withdrawal",
+     "it": "Per VcriptoV ne crei una che può leggere e fare ordini, mai prelevare."
+    },
+    {
+     "say": "On Bybit, if a key can withdraw, VcriptoV refuses it. Every key is stored encrypted.",
+     "visual": "vault encryption code lock",
+     "it": "Su Bybit, se una chiave può prelevare, VcriptoV la rifiuta. Ogni chiave è salvata cifrata."
+    },
+    {
+     "say": "And you can delete it on your exchange whenever you want, without asking us.",
+     "visual": "hand deleting key phone",
+     "it": "E puoi cancellarla sul tuo exchange quando vuoi, senza chiederci niente."
+    }
+   ]
+  },
+  "what vcriptov is not": {
+   "scenes": [
+    {
+     "say": "Let's start with what VcriptoV is not.",
+     "visual": "wolf crossing out sign",
+     "it": "Cominciamo da quello che VcriptoV non è."
+    },
+    {
+     "say": "It's not a bank, not a broker, and not an exchange. It never holds your money.",
+     "visual": "bank building crossed out",
+     "it": "Non è una banca, non è un broker e non è un exchange. Non tiene mai i tuoi soldi."
+    },
+    {
+     "say": "It doesn't sell signals, and it doesn't promise profits. Nobody honest can.",
+     "visual": "scam signal megaphone crossed",
+     "it": "Non vende segnali e non promette guadagni. Nessuna persona onesta può farlo."
+    },
+    {
+     "say": "What it is: charts, price levels, checked news and alerts, so you can decide with facts.",
+     "visual": "charts news alerts tools table",
+     "it": "Quello che è: grafici, livelli di prezzo, notizie controllate e avvisi, così decidi con i fatti."
+    }
+   ]
+  },
+  "crypto never sleeps, vcriptov doesn't either": {
+   "scenes": [
+    {
+     "say": "Crypto trades all night. You don't have to.",
+     "visual": "night city moon chart",
+     "it": "Le crypto si muovono tutta la notte. Tu non sei obbligato."
+    },
+    {
+     "say": "Follow a price on VcriptoV, choose what matters to you, and put the phone down.",
+     "visual": "phone table night calm",
+     "it": "Segui un prezzo su VcriptoV, scegli cosa ti interessa, e metti giù il telefono."
+    },
+    {
+     "say": "If it gets close to a ceiling or a floor, or breaks it, you get a notification.",
+     "visual": "notification bell glowing phone",
+     "it": "Se si avvicina a un tetto o a un pavimento, o lo rompe, ti arriva una notifica."
+    },
+    {
+     "say": "It's information, not an order to buy or sell. And your sleep is worth more than a chart.",
+     "visual": "sleeping wolf moon peaceful",
+     "it": "È un'informazione, non un ordine di comprare o vendere. E il tuo sonno vale più di un grafico."
+    }
+   ]
+  },
+  "what a ceiling and a floor are": {
+   "scenes": [
+    {
+     "say": "Throw a ball in a room: it bounces between the floor and the ceiling. Prices often do too.",
+     "visual": "ball bouncing room floor ceiling",
+     "it": "Lancia una palla in una stanza: rimbalza tra pavimento e tetto. Spesso lo fanno anche i prezzi."
+    },
+    {
+     "say": "A floor is a price where buyers came back several times.",
+     "visual": "floor bounce buyers chart",
+     "it": "Un pavimento è un prezzo dove chi compra è tornato più volte."
+    },
+    {
+     "say": "A ceiling is a price where sellers stopped the climb, again and again.",
+     "visual": "ceiling sellers stop climb",
+     "it": "Un tetto è un prezzo dove chi vende ha fermato la salita, ancora e ancora."
+    },
+    {
+     "say": "VcriptoV draws them from real daily candles. They can break, and that's useful to know too.",
+     "visual": "chart drawing lines wolf",
+     "it": "VcriptoV li disegna dalle candele giornaliere vere. Possono rompersi, ed è utile sapere anche questo."
+    }
+   ]
+  },
+  "learning and tools together": {
+   "scenes": [
+    {
+     "say": "Some sites teach you and never show a chart. Others show charts and never teach you.",
+     "visual": "books and charts separated",
+     "it": "Alcuni siti ti insegnano e non ti mostrano mai un grafico. Altri ti mostrano i grafici e non ti insegnano niente."
+    },
+    {
+     "say": "VcriptoV does both, in the same place.",
+     "visual": "books charts together desk",
+     "it": "VcriptoV fa tutte e due le cose, nello stesso posto."
+    },
+    {
+     "say": "Read an article about gold, then open the gold page and look at its real levels.",
+     "visual": "gold article newspaper chart",
+     "it": "Leggi un articolo sull'oro, poi apri la pagina dell'oro e guarda i suoi livelli veri."
+    },
+    {
+     "say": "That's how things stick: you learn it, then you see it happen.",
+     "visual": "lightbulb idea learning chart",
+     "it": "È così che le cose restano in mente: le impari, poi le vedi succedere."
+    }
+   ]
+  },
+  "why we built vcriptov": {
+   "scenes": [
+    {
+     "say": "Crypto has a noise problem. Everyone shouts, and almost nobody shows the data.",
+     "visual": "crowd shouting megaphones noise",
+     "it": "Le crypto hanno un problema di rumore. Tutti urlano, e quasi nessuno mostra i dati."
+    },
+    {
+     "say": "VcriptoV was built to do the opposite.",
+     "visual": "quiet room wolf desk",
+     "it": "VcriptoV è nato per fare il contrario."
+    },
+    {
+     "say": "News confirmed by several outlets, prices from real markets, levels you can check yourself.",
+     "visual": "newspapers data checking magnifying",
+     "it": "Notizie confermate da più testate, prezzi dei mercati veri, livelli che puoi controllare da solo."
+    },
+    {
+     "say": "And when we don't know something, we say it. Nobody can see the future, including us.",
+     "visual": "honest wolf crystal ball broken",
+     "it": "E quando non sappiamo una cosa, lo diciamo. Nessuno vede il futuro, noi compresi."
     }
    ]
   }

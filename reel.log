@@ -1,0 +1,13 @@
+Avanti: il sito pubblica (ultimo reel 14 ore fa, 27 pubblicati)
+video VcriptoV v005: ceilings and floors on gold too
+Traceback (most recent call last):
+  File "/home/runner/work/IA-/IA-/studio/autoreel.py", line 802, in <module>
+    main()
+  File "/home/runner/work/IA-/IA-/studio/autoreel.py", line 791, in main
+    make_promo(state, lib)
+  File "/home/runner/work/IA-/IA-/studio/autoreel.py", line 663, in make_promo
+    scenes = write_promo(angle)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/IA-/IA-/studio/autoreel.py", line 308, in write_promo
+    raise RuntimeError(f"copione VcriptoV non riuscito: {last}")
+RuntimeError: copione VcriptoV non riuscito: nessuna AI ha risposto: llm7 GLM-5.3-Flash: 400 {"error":{"message":"Model 'GLM-5.3-Flash' is currently unavailable.","type":"invalid_request_error","param":null,"code":"model_unavailable"}} | llm7 gemma4:31b: 429 {"error":{"message":"Your free token allowance has been reached. Please retry in 14813 seconds. To continue with pay-as-you-go, add funds to your account and use your API key: https://dash.llm7.io/#/b | llm7 codestral-latest: 400 {"error":{"message":"Model 'codestral-latest' is currently unavailable.","type":"invalid_request_error","param":null,"code":"model_unavailable"}} | pollinations: 400 {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-16T07:53:08.303Z"},"status": | pollinations: 402 {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 1 reply every 45 seconds per network. Retry after 24s, or get unlimited replies with a Pollinations API key at | pollinations: 400 {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-16T07:54:09.956Z"},"status":

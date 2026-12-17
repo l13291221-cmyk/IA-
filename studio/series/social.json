@@ -9075,6 +9075,26 @@
   "topic_it": "Come iniziare a investire con pochissimi soldi",
   "next_it": "cosa fare quando la tua moneta perde metà del valore"
  },
+ "418": {
+  "part": 418,
+  "promo": false,
+  "hook_en": "Your coin just lost half its value. The worst move is the one you make in the next five minutes.",
+  "hook_it": "La tua moneta ha appena perso metà del valore. La mossa peggiore è quella dei prossimi cinque minuti.",
+  "points_en": [
+   "Remember the math: after a fifty percent drop, the price must double just to get back.",
+   "Ask one question. Did the whole market fall, or only this coin?",
+   "If the reason you bought it is gone, holding is hope, not a plan."
+  ],
+  "points_it": [
+   "Ricorda i conti: dopo un calo del cinquanta per cento, il prezzo deve raddoppiare solo per tornare dov'era.",
+   "Fatti una domanda: è sceso tutto il mercato o solo questa moneta?",
+   "Se il motivo per cui l'avevi comprata non c'è più, tenerla è speranza, non un piano."
+  ],
+  "topic_en": "What to do when your coin drops fifty percent",
+  "next_en": "why diversification works over the long run",
+  "topic_it": "Cosa fare quando la tua moneta perde metà del valore",
+  "next_it": "perché diversificare funziona nel lungo periodo"
+ },
  "v001": {
   "part": 1,
   "promo": true,

@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Your coin just lost half its value. The worst move is the one you make in the next five minutes.",
+   "img": "intro",
+   "caption": true,
+   "after": "107_s0.jpg:flip"
+  },
+  {
+   "say": "Remember the math: after a fifty percent drop, the price must double just to get back.",
+   "img": "L131.jpg"
+  },
+  {
+   "say": "Ask one question. Did the whole market fall, or only this coin?",
+   "img": "300_s0.jpg"
+  },
+  {
+   "say": "If the reason you bought it is gone, holding is hope, not a plan.",
+   "img": "L167.jpg"
+  },
+  {
+   "say": "And if you can't sleep, you probably put in too much. That's the real lesson.",
+   "img": "p050_s0.jpg"
+  },
+  {
+   "say": "Follow for part 419: why diversification works over the long run. Not financial advice.",
+   "img": "L258.jpg"
+  }
+ ],
+ "it": [
+  "La tua moneta ha appena perso metà del valore. La mossa peggiore è quella dei prossimi cinque minuti.",
+  "Ricorda i conti: dopo un calo del cinquanta per cento, il prezzo deve raddoppiare solo per tornare dov'era.",
+  "Fatti una domanda: è sceso tutto il mercato o solo questa moneta?",
+  "Se il motivo per cui l'avevi comprata non c'è più, tenerla è speranza, non un piano.",
+  "E se non dormi, forse ci avevi messo troppo. È questa la vera lezione.",
+  "Segui per la parte 419: perché diversificare funziona nel lungo periodo. Non è un consiglio finanziario."
+ ]
+}

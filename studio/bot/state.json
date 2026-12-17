@@ -1,16 +1,8 @@
 {
- "next_part": 418,
+ "next_part": 419,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "383": [
-   "339_s0",
-   "383_s0",
-   "L195",
-   "L234",
-   "L246",
-   "L253"
-  ],
   "384": [
    "07_s5",
    "13_s6",
@@ -316,6 +308,14 @@
    "L247",
    "p110_s0",
    "p140_s0"
+  ],
+  "418": [
+   "107_s0",
+   "300_s0",
+   "L131",
+   "L167",
+   "L258",
+   "p050_s0"
   ]
  },
  "topics_done": [
@@ -345,7 +345,8 @@
   "what makes Bitcoin different from every other coin",
   "the hidden cost of keeping cash at home",
   "why small caps can go to zero",
-  "how to start investing with very little money"
+  "how to start investing with very little money",
+  "what to do when your coin drops fifty percent"
  ],
  "made": [
   {
@@ -507,6 +508,11 @@
    "part": "v005",
    "topic": "VcriptoV: tap a candle and see the news behind it",
    "date": "2026-12-16"
+  },
+  {
+   "part": "418",
+   "topic": "what to do when your coin drops fifty percent",
+   "date": "2026-12-17"
   }
  ],
  "promo_angles_done": [
@@ -518,7 +524,6 @@
  ],
  "next_promo": 6,
  "order": [
-  "383",
   "384",
   "385",
   "386",
@@ -557,6 +562,7 @@
   "415",
   "416",
   "417",
-  "v005"
+  "v005",
+  "418"
  ]
 }

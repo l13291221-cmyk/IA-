@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Nobody knows which investment will win next year. That's exactly why people spread their money.",
+   "img": "intro",
+   "caption": true,
+   "after": "L186.jpg:flip"
+  },
+  {
+   "say": "If you own one company and it fails, you can lose everything.",
+   "img": "L295.jpg"
+  },
+  {
+   "say": "If you own hundreds, one failure is just a bad day.",
+   "img": "05_s1.jpg:flip"
+  },
+  {
+   "say": "But ten coins that all fall together are not diversification. They're the same bet, ten times.",
+   "img": "20_s3.jpg"
+  },
+  {
+   "say": "It can't remove losses. It makes one single mistake much harder to turn into a disaster.",
+   "img": "18_s0.jpg:flip"
+  },
+  {
+   "say": "Follow for part 420: how scammers use fake celebrity videos. Not financial advice.",
+   "img": "L260.jpg:flip"
+  }
+ ],
+ "it": [
+  "Nessuno sa quale investimento vincerà l'anno prossimo. È proprio per questo che si divide il denaro.",
+  "Se possiedi una sola azienda e fallisce, puoi perdere tutto.",
+  "Se ne possiedi centinaia, un fallimento è solo una brutta giornata.",
+  "Ma dieci monete che scendono tutte insieme non sono diversificazione. Sono la stessa scommessa, dieci volte.",
+  "Non elimina le perdite. Rende molto più difficile che un solo errore diventi un disastro.",
+  "Segui per la parte 420: come i truffatori usano i video falsi dei personaggi famosi. Non è un consiglio finanziario."
+ ]
+}

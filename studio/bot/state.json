@@ -1,16 +1,8 @@
 {
- "next_part": 419,
+ "next_part": 420,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "384": [
-   "07_s5",
-   "13_s6",
-   "216_s0",
-   "297_s0",
-   "384_s0",
-   "L179"
-  ],
   "385": [
    "179_s0",
    "210_s0",
@@ -316,6 +308,14 @@
    "L167",
    "L258",
    "p050_s0"
+  ],
+  "419": [
+   "05_s1",
+   "18_s0",
+   "20_s3",
+   "L186",
+   "L260",
+   "L295"
   ]
  },
  "topics_done": [
@@ -346,7 +346,8 @@
   "the hidden cost of keeping cash at home",
   "why small caps can go to zero",
   "how to start investing with very little money",
-  "what to do when your coin drops fifty percent"
+  "what to do when your coin drops fifty percent",
+  "why diversification works over the long run"
  ],
  "made": [
   {
@@ -513,6 +514,11 @@
    "part": "418",
    "topic": "what to do when your coin drops fifty percent",
    "date": "2026-12-17"
+  },
+  {
+   "part": "419",
+   "topic": "why diversification works over the long run",
+   "date": "2026-12-18"
   }
  ],
  "promo_angles_done": [
@@ -524,7 +530,6 @@
  ],
  "next_promo": 6,
  "order": [
-  "384",
   "385",
   "386",
   "387",
@@ -563,6 +568,7 @@
   "416",
   "417",
   "v005",
-  "418"
+  "418",
+  "419"
  ]
 }

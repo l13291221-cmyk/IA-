@@ -9095,6 +9095,26 @@
   "topic_it": "Cosa fare quando la tua moneta perde metà del valore",
   "next_it": "perché diversificare funziona nel lungo periodo"
  },
+ "419": {
+  "part": 419,
+  "promo": false,
+  "hook_en": "Nobody knows which investment will win next year. That's exactly why people spread their money.",
+  "hook_it": "Nessuno sa quale investimento vincerà l'anno prossimo. È proprio per questo che si divide il denaro.",
+  "points_en": [
+   "If you own one company and it fails, you can lose everything.",
+   "If you own hundreds, one failure is just a bad day.",
+   "But ten coins that all fall together are not diversification. They're the same bet, ten times."
+  ],
+  "points_it": [
+   "Se possiedi una sola azienda e fallisce, puoi perdere tutto.",
+   "Se ne possiedi centinaia, un fallimento è solo una brutta giornata.",
+   "Ma dieci monete che scendono tutte insieme non sono diversificazione. Sono la stessa scommessa, dieci volte."
+  ],
+  "topic_en": "Why diversification works over the long run",
+  "next_en": "how scammers use fake celebrity videos",
+  "topic_it": "Perché diversificare funziona nel lungo periodo",
+  "next_it": "come i truffatori usano i video falsi dei personaggi famosi"
+ },
  "v001": {
   "part": 1,
   "promo": true,

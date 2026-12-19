@@ -9115,6 +9115,26 @@
   "topic_it": "Perché diversificare funziona nel lungo periodo",
   "next_it": "come i truffatori usano i video falsi dei personaggi famosi"
  },
+ "420": {
+  "part": 420,
+  "promo": false,
+  "hook_en": "That famous billionaire promising to double your crypto? He never said it. The video is fake.",
+  "hook_it": "Quel miliardario famoso che promette di raddoppiarti le crypto? Non l'ha mai detto. Il video è falso.",
+  "points_en": [
+   "Today, AI can copy a face and a voice well enough to fool almost anyone.",
+   "The trick never changes: send coins first, and get more back. Nobody ever gets more back.",
+   "Look for the pressure. A countdown, a live stream, a code to scan right now."
+  ],
+  "points_it": [
+   "Oggi l'AI può copiare un volto e una voce abbastanza bene da ingannare quasi chiunque.",
+   "Il trucco è sempre lo stesso: manda prima le monete e ne riceverai di più. Nessuno ne riceve mai di più.",
+   "Cerca la fretta: un conto alla rovescia, una diretta, un codice da inquadrare subito."
+  ],
+  "topic_en": "How scammers use fake celebrity videos",
+  "next_en": "the difference between price and value",
+  "topic_it": "Come i truffatori usano i video falsi dei personaggi famosi",
+  "next_it": "la differenza tra prezzo e valore"
+ },
  "v001": {
   "part": 1,
   "promo": true,

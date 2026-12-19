@@ -1,16 +1,8 @@
 {
- "next_part": 420,
+ "next_part": 421,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "385": [
-   "179_s0",
-   "210_s0",
-   "385_s0",
-   "L098",
-   "L117",
-   "L262"
-  ],
   "386": [
    "04_s1",
    "386_s0",
@@ -316,6 +308,14 @@
    "L186",
    "L260",
    "L295"
+  ],
+  "420": [
+   "295_s0",
+   "39_s2",
+   "L163",
+   "L180",
+   "L200",
+   "L250"
   ]
  },
  "topics_done": [
@@ -347,7 +347,8 @@
   "why small caps can go to zero",
   "how to start investing with very little money",
   "what to do when your coin drops fifty percent",
-  "why diversification works over the long run"
+  "why diversification works over the long run",
+  "how scammers use fake celebrity videos"
  ],
  "made": [
   {
@@ -519,6 +520,11 @@
    "part": "419",
    "topic": "why diversification works over the long run",
    "date": "2026-12-18"
+  },
+  {
+   "part": "420",
+   "topic": "how scammers use fake celebrity videos",
+   "date": "2026-12-19"
   }
  ],
  "promo_angles_done": [
@@ -530,7 +536,6 @@
  ],
  "next_promo": 6,
  "order": [
-  "385",
   "386",
   "387",
   "388",
@@ -569,6 +574,7 @@
   "417",
   "v005",
   "418",
-  "419"
+  "419",
+  "420"
  ]
 }

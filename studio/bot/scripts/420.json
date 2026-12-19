@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "That famous billionaire promising to double your crypto? He never said it. The video is fake.",
+   "img": "intro",
+   "caption": true,
+   "after": "L163.jpg"
+  },
+  {
+   "say": "Today, AI can copy a face and a voice well enough to fool almost anyone.",
+   "img": "295_s0.jpg:flip"
+  },
+  {
+   "say": "The trick never changes: send coins first, and get more back. Nobody ever gets more back.",
+   "img": "39_s2.jpg:flip"
+  },
+  {
+   "say": "Look for the pressure. A countdown, a live stream, a code to scan right now.",
+   "img": "L200.jpg"
+  },
+  {
+   "say": "A crypto transfer can't be cancelled. So stop, close the video, and check the official website yourself.",
+   "img": "L180.jpg:flip"
+  },
+  {
+   "say": "Follow for part 421: the difference between price and value. Not financial advice.",
+   "img": "L250.jpg"
+  }
+ ],
+ "it": [
+  "Quel miliardario famoso che promette di raddoppiarti le crypto? Non l'ha mai detto. Il video è falso.",
+  "Oggi l'AI può copiare un volto e una voce abbastanza bene da ingannare quasi chiunque.",
+  "Il trucco è sempre lo stesso: manda prima le monete e ne riceverai di più. Nessuno ne riceve mai di più.",
+  "Cerca la fretta: un conto alla rovescia, una diretta, un codice da inquadrare subito.",
+  "Un invio di crypto non si può annullare. Quindi fermati, chiudi il video e controlla da solo il sito ufficiale.",
+  "Segui per la parte 421: la differenza tra prezzo e valore. Non è un consiglio finanziario."
+ ]
+}

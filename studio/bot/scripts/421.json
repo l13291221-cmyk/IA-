@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Price is what you pay. Value is what you get. Mixing them up is expensive.",
+   "img": "intro",
+   "caption": true,
+   "after": "L129.jpg"
+  },
+  {
+   "say": "Price changes every second, because it only shows the last deal between a buyer and a seller.",
+   "img": "150_s0.jpg:flip"
+  },
+  {
+   "say": "Value moves slowly. It comes from things like profits, real use, or scarcity.",
+   "img": "L109.jpg"
+  },
+  {
+   "say": "A coin that costs one cent isn't cheap. With billions of coins around, it can be very expensive.",
+   "img": "11_s3.jpg:flip"
+  },
+  {
+   "say": "So before you ask how much it costs, ask what you're really buying.",
+   "img": "276_s0.jpg"
+  },
+  {
+   "say": "Follow for part 422: why stablecoins matter for traders. Not financial advice.",
+   "img": "L251.jpg"
+  }
+ ],
+ "it": [
+  "Il prezzo è quello che paghi. Il valore è quello che ottieni. Confonderli costa caro.",
+  "Il prezzo cambia ogni secondo, perché mostra solo l'ultimo accordo tra chi compra e chi vende.",
+  "Il valore si muove lentamente. Nasce da cose come gli utili, l'uso reale o la scarsità.",
+  "Una moneta da un centesimo non è per forza economica. Se ne esistono miliardi, può essere carissima.",
+  "Quindi, prima di chiedere quanto costa, chiediti che cosa stai comprando davvero.",
+  "Segui per la parte 422: perché le stablecoin contano per chi fa trading. Non è un consiglio finanziario."
+ ]
+}

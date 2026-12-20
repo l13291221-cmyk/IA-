@@ -9135,6 +9135,26 @@
   "topic_it": "Come i truffatori usano i video falsi dei personaggi famosi",
   "next_it": "la differenza tra prezzo e valore"
  },
+ "421": {
+  "part": 421,
+  "promo": false,
+  "hook_en": "Price is what you pay. Value is what you get. Mixing them up is expensive.",
+  "hook_it": "Il prezzo è quello che paghi. Il valore è quello che ottieni. Confonderli costa caro.",
+  "points_en": [
+   "Price changes every second, because it only shows the last deal between a buyer and a seller.",
+   "Value moves slowly. It comes from things like profits, real use, or scarcity.",
+   "A coin that costs one cent isn't cheap. With billions of coins around, it can be very expensive."
+  ],
+  "points_it": [
+   "Il prezzo cambia ogni secondo, perché mostra solo l'ultimo accordo tra chi compra e chi vende.",
+   "Il valore si muove lentamente. Nasce da cose come gli utili, l'uso reale o la scarsità.",
+   "Una moneta da un centesimo non è per forza economica. Se ne esistono miliardi, può essere carissima."
+  ],
+  "topic_en": "The difference between price and value",
+  "next_en": "why stablecoins matter for traders",
+  "topic_it": "La differenza tra prezzo e valore",
+  "next_it": "perché le stablecoin contano per chi fa trading"
+ },
  "v001": {
   "part": 1,
   "promo": true,

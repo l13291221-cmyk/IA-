@@ -9155,6 +9155,26 @@
   "topic_it": "La differenza tra prezzo e valore",
   "next_it": "perché le stablecoin contano per chi fa trading"
  },
+ "422": {
+  "part": 422,
+  "promo": false,
+  "hook_en": "In a market that never stops moving, some coins are built to stand still.",
+  "hook_it": "In un mercato che non sta mai fermo, alcune monete sono fatte per restare ferme.",
+  "points_en": [
+   "Stablecoins try to stay equal to one dollar, so traders can step aside without leaving crypto.",
+   "Most coins are priced against them, so they work like the cash of crypto markets.",
+   "But stable doesn't mean safe. In 2022, TerraUSD lost its dollar value in a few days."
+  ],
+  "points_it": [
+   "Le stablecoin cercano di valere sempre un dollaro: così chi fa trading può mettersi da parte senza uscire dalle crypto.",
+   "Quasi tutte le monete hanno il prezzo contro una stablecoin: sono un po' i contanti del mercato crypto.",
+   "Ma stabile non vuol dire sicura. Nel 2022 TerraUSD ha perso il valore di un dollaro in pochi giorni."
+  ],
+  "topic_en": "Why stablecoins matter for traders",
+  "next_en": "how to think like a long-term investor",
+  "topic_it": "Perché le stablecoin contano per chi fa trading",
+  "next_it": "come ragiona chi investe a lungo termine"
+ },
  "v001": {
   "part": 1,
   "promo": true,

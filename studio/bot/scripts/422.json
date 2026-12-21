@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "In a market that never stops moving, some coins are built to stand still.",
+   "img": "intro",
+   "caption": true,
+   "after": "34_s0.jpg"
+  },
+  {
+   "say": "Stablecoins try to stay equal to one dollar, so traders can step aside without leaving crypto.",
+   "img": "07_s1.jpg"
+  },
+  {
+   "say": "Most coins are priced against them, so they work like the cash of crypto markets.",
+   "img": "121_s0.jpg:flip"
+  },
+  {
+   "say": "But stable doesn't mean safe. In 2022, TerraUSD lost its dollar value in a few days.",
+   "img": "369_s0.jpg"
+  },
+  {
+   "say": "Before holding one, find out what backs it, and who checks those reserves.",
+   "img": "L108.jpg:flip"
+  },
+  {
+   "say": "Follow for part 423: how to think like a long-term investor. Not financial advice.",
+   "img": "12_s6.jpg:flip"
+  }
+ ],
+ "it": [
+  "In un mercato che non sta mai fermo, alcune monete sono fatte per restare ferme.",
+  "Le stablecoin cercano di valere sempre un dollaro: così chi fa trading può mettersi da parte senza uscire dalle crypto.",
+  "Quasi tutte le monete hanno il prezzo contro una stablecoin: sono un po' i contanti del mercato crypto.",
+  "Ma stabile non vuol dire sicura. Nel 2022 TerraUSD ha perso il valore di un dollaro in pochi giorni.",
+  "Prima di tenerne una, scopri cosa c'è dietro e chi controlla quelle riserve.",
+  "Segui per la parte 423: come ragiona chi investe a lungo termine. Non è un consiglio finanziario."
+ ]
+}

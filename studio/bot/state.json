@@ -1,16 +1,8 @@
 {
- "next_part": 422,
+ "next_part": 423,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "387": [
-   "04_s6",
-   "09_s4",
-   "285_s0",
-   "302_s0",
-   "387_s0",
-   "L009"
-  ],
   "388": [
    "03_s2",
    "129_s0",
@@ -316,6 +308,14 @@
    "L109",
    "L129",
    "L251"
+  ],
+  "422": [
+   "07_s1",
+   "121_s0",
+   "12_s6",
+   "34_s0",
+   "369_s0",
+   "L108"
   ]
  },
  "topics_done": [
@@ -349,7 +349,8 @@
   "what to do when your coin drops fifty percent",
   "why diversification works over the long run",
   "how scammers use fake celebrity videos",
-  "the difference between price and value"
+  "the difference between price and value",
+  "why stablecoins matter for traders"
  ],
  "made": [
   {
@@ -531,6 +532,11 @@
    "part": "421",
    "topic": "the difference between price and value",
    "date": "2026-12-20"
+  },
+  {
+   "part": "422",
+   "topic": "why stablecoins matter for traders",
+   "date": "2026-12-21"
   }
  ],
  "promo_angles_done": [
@@ -542,7 +548,6 @@
  ],
  "next_promo": 6,
  "order": [
-  "387",
   "388",
   "389",
   "390",
@@ -581,6 +586,7 @@
   "418",
   "419",
   "420",
-  "421"
+  "421",
+  "422"
  ]
 }

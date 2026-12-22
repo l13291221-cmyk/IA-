@@ -9175,6 +9175,26 @@
   "topic_it": "Perché le stablecoin contano per chi fa trading",
   "next_it": "come ragiona chi investe a lungo termine"
  },
+ "423": {
+  "part": 423,
+  "promo": false,
+  "hook_en": "A long-term investor checks prices less, and sleeps more. Here's how they think.",
+  "hook_it": "Chi investe a lungo termine guarda meno i prezzi e dorme di più. Ecco come ragiona.",
+  "points_en": [
+   "They ask: will this still matter in ten years? If they can't answer, they don't buy.",
+   "They expect bad years. A falling market is part of the trip, not a surprise.",
+   "They write down why they bought. Then fear has to argue with a reason."
+  ],
+  "points_it": [
+   "Si chiede: tra dieci anni conterà ancora? Se non sa rispondere, non compra.",
+   "Mette in conto gli anni brutti. Un mercato che scende fa parte del viaggio, non è una sorpresa.",
+   "Scrive perché ha comprato. Così la paura deve discutere con un motivo."
+  ],
+  "topic_en": "How to think like a long-term investor",
+  "next_en": "why liquidity matters more than hype",
+  "topic_it": "Come ragiona chi investe a lungo termine",
+  "next_it": "perché la liquidità conta più della moda"
+ },
  "v001": {
   "part": 1,
   "promo": true,

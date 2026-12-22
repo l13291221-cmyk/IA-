@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "A long-term investor checks prices less, and sleeps more. Here's how they think.",
+   "img": "intro",
+   "caption": true,
+   "after": "148_s0.jpg"
+  },
+  {
+   "say": "They ask: will this still matter in ten years? If they can't answer, they don't buy.",
+   "img": "185_s0.jpg:flip"
+  },
+  {
+   "say": "They expect bad years. A falling market is part of the trip, not a surprise.",
+   "img": "L307.jpg:flip"
+  },
+  {
+   "say": "They write down why they bought. Then fear has to argue with a reason.",
+   "img": "L197.jpg"
+  },
+  {
+   "say": "And they only use money they won't need soon, because time is the one thing you can't rush.",
+   "img": "L184.jpg"
+  },
+  {
+   "say": "Follow for part 424: why liquidity matters more than hype. Not financial advice.",
+   "img": "L261.jpg:flip"
+  }
+ ],
+ "it": [
+  "Chi investe a lungo termine guarda meno i prezzi e dorme di più. Ecco come ragiona.",
+  "Si chiede: tra dieci anni conterà ancora? Se non sa rispondere, non compra.",
+  "Mette in conto gli anni brutti. Un mercato che scende fa parte del viaggio, non è una sorpresa.",
+  "Scrive perché ha comprato. Così la paura deve discutere con un motivo.",
+  "E usa solo soldi che non gli servono presto, perché il tempo è l'unica cosa che non si può affrettare.",
+  "Segui per la parte 424: perché la liquidità conta più della moda. Non è un consiglio finanziario."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "A coin can be up a lot on your screen, and still be impossible to sell.",
+   "img": "intro",
+   "caption": true,
+   "after": "41_s1.jpg"
+  },
+  {
+   "say": "Liquidity means there are enough real buyers and sellers near the current price.",
+   "img": "L275.jpg"
+  },
+  {
+   "say": "Without it, your own sale pushes the price down, and you get much less than you expected.",
+   "img": "383_s0.jpg"
+  },
+  {
+   "say": "Hype can disappear overnight. When it does, the exit door gets very small.",
+   "img": "L175.jpg:flip"
+  },
+  {
+   "say": "So look at the trading volume before the price. Getting in is easy. Getting out is the test.",
+   "img": "12_s4.jpg"
+  },
+  {
+   "say": "Follow for part 425: what happens when a bank fails. Not financial advice.",
+   "img": "L264.jpg:flip"
+  }
+ ],
+ "it": [
+  "Una moneta può essere salita tantissimo sullo schermo, ed essere comunque impossibile da vendere.",
+  "Liquidità vuol dire che ci sono abbastanza compratori e venditori veri vicino al prezzo di adesso.",
+  "Senza, è la tua stessa vendita a spingere giù il prezzo, e ricevi molto meno di quanto pensavi.",
+  "La moda può sparire in una notte. E quando succede, la porta d'uscita diventa piccolissima.",
+  "Quindi guarda gli scambi prima del prezzo. Entrare è facile. La prova è uscire.",
+  "Segui per la parte 425: cosa succede quando una banca fallisce. Non è un consiglio finanziario."
+ ]
+}

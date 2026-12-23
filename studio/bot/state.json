@@ -1,16 +1,8 @@
 {
- "next_part": 424,
+ "next_part": 425,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "389": [
-   "01_s8",
-   "107_s0",
-   "183_s0",
-   "289_s0",
-   "389_s0",
-   "L187"
-  ],
   "390": [
    "09_s6",
    "10_s5",
@@ -316,6 +308,14 @@
    "L197",
    "L261",
    "L307"
+  ],
+  "424": [
+   "12_s4",
+   "383_s0",
+   "41_s1",
+   "L175",
+   "L264",
+   "L275"
   ]
  },
  "topics_done": [
@@ -351,7 +351,8 @@
   "how scammers use fake celebrity videos",
   "the difference between price and value",
   "why stablecoins matter for traders",
-  "how to think like a long-term investor"
+  "how to think like a long-term investor",
+  "why liquidity matters more than hype"
  ],
  "made": [
   {
@@ -543,6 +544,11 @@
    "part": "423",
    "topic": "how to think like a long-term investor",
    "date": "2026-12-22"
+  },
+  {
+   "part": "424",
+   "topic": "why liquidity matters more than hype",
+   "date": "2026-12-23"
   }
  ],
  "promo_angles_done": [
@@ -554,7 +560,6 @@
  ],
  "next_promo": 6,
  "order": [
-  "389",
   "390",
   "391",
   "392",
@@ -593,6 +598,7 @@
   "420",
   "421",
   "422",
-  "423"
+  "423",
+  "424"
  ]
 }

@@ -3,13 +3,6 @@
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "390": [
-   "09_s6",
-   "10_s5",
-   "354_s0",
-   "390_s0",
-   "L230"
-  ],
   "391": [
    "70_s2",
    "L057",
@@ -316,6 +309,13 @@
    "L175",
    "L264",
    "L275"
+  ],
+  "v006": [
+   "232_s0",
+   "26_s0",
+   "L053",
+   "L249",
+   "L321"
   ]
  },
  "topics_done": [
@@ -549,6 +549,11 @@
    "part": "424",
    "topic": "why liquidity matters more than hype",
    "date": "2026-12-23"
+  },
+  {
+   "part": "v006",
+   "topic": "VcriptoV: ceilings and floors on gold too",
+   "date": "2026-12-23"
   }
  ],
  "promo_angles_done": [
@@ -556,11 +561,11 @@
   "your money stays on your own exchange",
   "start for free",
   "the AI assistant",
-  "tap a candle and see the news behind it"
+  "tap a candle and see the news behind it",
+  "ceilings and floors on gold too"
  ],
- "next_promo": 6,
+ "next_promo": 7,
  "order": [
-  "390",
   "391",
   "392",
   "v001",
@@ -599,6 +604,7 @@
   "421",
   "422",
   "423",
-  "424"
+  "424",
+  "v006"
  ]
 }

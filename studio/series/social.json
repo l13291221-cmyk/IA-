@@ -9195,6 +9195,26 @@
   "topic_it": "Come ragiona chi investe a lungo termine",
   "next_it": "perché la liquidità conta più della moda"
  },
+ "424": {
+  "part": 424,
+  "promo": false,
+  "hook_en": "A coin can be up a lot on your screen, and still be impossible to sell.",
+  "hook_it": "Una moneta può essere salita tantissimo sullo schermo, ed essere comunque impossibile da vendere.",
+  "points_en": [
+   "Liquidity means there are enough real buyers and sellers near the current price.",
+   "Without it, your own sale pushes the price down, and you get much less than you expected.",
+   "Hype can disappear overnight. When it does, the exit door gets very small."
+  ],
+  "points_it": [
+   "Liquidità vuol dire che ci sono abbastanza compratori e venditori veri vicino al prezzo di adesso.",
+   "Senza, è la tua stessa vendita a spingere giù il prezzo, e ricevi molto meno di quanto pensavi.",
+   "La moda può sparire in una notte. E quando succede, la porta d'uscita diventa piccolissima."
+  ],
+  "topic_en": "Why liquidity matters more than hype",
+  "next_en": "what happens when a bank fails",
+  "topic_it": "Perché la liquidità conta più della moda",
+  "next_it": "cosa succede quando una banca fallisce"
+ },
  "v001": {
   "part": 1,
   "promo": true,

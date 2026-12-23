@@ -9313,5 +9313,25 @@
   "next_en": null,
   "topic_it": "Perché il prezzo è saltato proprio in quel momento?",
   "next_it": null
+ },
+ "v006": {
+  "part": 6,
+  "promo": true,
+  "hook_en": "Gold has a memory. Some prices stopped it again and again.",
+  "hook_it": "L'oro ha memoria. Alcuni prezzi l'hanno fermato più e più volte.",
+  "points_en": [
+   "VcriptoV finds those prices from real daily candles: ceilings above, floors below.",
+   "Not only gold. Silver, platinum, copper, oil, and the biggest cryptocurrencies too.",
+   "A level isn't a forecast: the price can break it at any time. But now you know where to look."
+  ],
+  "points_it": [
+   "VcriptoV trova quei prezzi dalle candele giornaliere vere: tetti sopra, pavimenti sotto.",
+   "Non solo l'oro. Anche argento, platino, rame, petrolio e le crypto più grandi.",
+   "Un livello non è una previsione: il prezzo può romperlo in ogni momento. Ma ora sai dove guardare."
+  ],
+  "topic_en": "Gold has a memory. Some prices stopped it again and again",
+  "next_en": null,
+  "topic_it": "L'oro ha memoria. Alcuni prezzi l'hanno fermato più e più volte",
+  "next_it": null
  }
 }

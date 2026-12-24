@@ -1,16 +1,8 @@
 {
- "next_part": 425,
+ "next_part": 426,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "391": [
-   "70_s2",
-   "L057",
-   "L058",
-   "L247",
-   "L321",
-   "L335"
-  ],
   "392": [
    "10_s1",
    "243_s0",
@@ -316,6 +308,14 @@
    "L053",
    "L249",
    "L321"
+  ],
+  "425": [
+   "07_s6",
+   "11_s2",
+   "218_s0",
+   "355_s0",
+   "L157",
+   "L289"
   ]
  },
  "topics_done": [
@@ -352,7 +352,8 @@
   "the difference between price and value",
   "why stablecoins matter for traders",
   "how to think like a long-term investor",
-  "why liquidity matters more than hype"
+  "why liquidity matters more than hype",
+  "what happens when a bank fails"
  ],
  "made": [
   {
@@ -554,6 +555,11 @@
    "part": "v006",
    "topic": "VcriptoV: ceilings and floors on gold too",
    "date": "2026-12-23"
+  },
+  {
+   "part": "425",
+   "topic": "what happens when a bank fails",
+   "date": "2026-12-24"
   }
  ],
  "promo_angles_done": [
@@ -566,7 +572,6 @@
  ],
  "next_promo": 7,
  "order": [
-  "391",
   "392",
   "v001",
   "393",
@@ -605,6 +610,7 @@
   "422",
   "423",
   "424",
-  "v006"
+  "v006",
+  "425"
  ]
 }

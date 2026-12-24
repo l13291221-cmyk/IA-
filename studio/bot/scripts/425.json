@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Banks can fail. It has happened many times. So what happens to your money?",
+   "img": "intro",
+   "caption": true,
+   "after": "11_s2.jpg"
+  },
+  {
+   "say": "A bank doesn't keep all deposits in a vault. Most of that money is lent to other people.",
+   "img": "355_s0.jpg"
+  },
+  {
+   "say": "If everyone wants their cash on the same day, even a big bank can run out.",
+   "img": "L289.jpg"
+  },
+  {
+   "say": "That's why deposits are insured: in the European Union, up to one hundred thousand euros per person, per bank.",
+   "img": "L157.jpg"
+  },
+  {
+   "say": "Crypto on an exchange usually has no protection like that. Know where your money really sits.",
+   "img": "218_s0.jpg"
+  },
+  {
+   "say": "Follow for part 426: how to build a simple crypto routine. Not financial advice.",
+   "img": "07_s6.jpg"
+  }
+ ],
+ "it": [
+  "Le banche possono fallire. È già successo tante volte. E i tuoi soldi?",
+  "Una banca non tiene tutti i depositi in cassaforte. Gran parte di quei soldi è prestata ad altre persone.",
+  "Se tutti vogliono i contanti lo stesso giorno, anche una grande banca può restare senza.",
+  "Per questo i depositi sono protetti: nell'Unione Europea fino a centomila euro a persona, per ogni banca.",
+  "Le crypto su un exchange di solito non hanno una protezione così. Sappi sempre dove stanno davvero i tuoi soldi.",
+  "Segui per la parte 426: come crearsi una semplice routine per le crypto. Non è un consiglio finanziario."
+ ]
+}

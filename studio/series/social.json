@@ -9215,6 +9215,26 @@
   "topic_it": "Perché la liquidità conta più della moda",
   "next_it": "cosa succede quando una banca fallisce"
  },
+ "425": {
+  "part": 425,
+  "promo": false,
+  "hook_en": "Banks can fail. It has happened many times. So what happens to your money?",
+  "hook_it": "Le banche possono fallire. È già successo tante volte. E i tuoi soldi?",
+  "points_en": [
+   "A bank doesn't keep all deposits in a vault. Most of that money is lent to other people.",
+   "If everyone wants their cash on the same day, even a big bank can run out.",
+   "That's why deposits are insured: in the European Union, up to one hundred thousand euros per person, per bank."
+  ],
+  "points_it": [
+   "Una banca non tiene tutti i depositi in cassaforte. Gran parte di quei soldi è prestata ad altre persone.",
+   "Se tutti vogliono i contanti lo stesso giorno, anche una grande banca può restare senza.",
+   "Per questo i depositi sono protetti: nell'Unione Europea fino a centomila euro a persona, per ogni banca."
+  ],
+  "topic_en": "What happens when a bank fails",
+  "next_en": "how to build a simple crypto routine",
+  "topic_it": "Cosa succede quando una banca fallisce",
+  "next_it": "come crearsi una semplice routine per le crypto"
+ },
  "v001": {
   "part": 1,
   "promo": true,

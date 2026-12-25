@@ -9235,6 +9235,26 @@
   "topic_it": "Cosa succede quando una banca fallisce",
   "next_it": "come crearsi una semplice routine per le crypto"
  },
+ "426": {
+  "part": 426,
+  "promo": false,
+  "hook_en": "Checking the price fifty times a day isn't research. It's stress. Try this instead.",
+  "hook_it": "Guardare il prezzo cinquanta volte al giorno non è studiare. È stress. Prova così.",
+  "points_en": [
+   "Choose one moment a day to look at the market, for ten minutes, then close the app.",
+   "Set price alerts, so the market calls you, and not the other way around.",
+   "Once a week, read why prices moved, from at least two serious sources."
+  ],
+  "points_it": [
+   "Scegli un momento al giorno per guardare il mercato: dieci minuti, poi chiudi l'app.",
+   "Metti degli avvisi di prezzo: così è il mercato che chiama te, non il contrario.",
+   "Una volta a settimana leggi perché i prezzi si sono mossi, da almeno due fonti serie."
+  ],
+  "topic_en": "How to build a simple crypto routine",
+  "next_en": "why lithium became so important",
+  "topic_it": "Come crearsi una semplice routine per le crypto",
+  "next_it": "perché il litio è diventato così importante"
+ },
  "v001": {
   "part": 1,
   "promo": true,

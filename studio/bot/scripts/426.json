@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Checking the price fifty times a day isn't research. It's stress. Try this instead.",
+   "img": "intro",
+   "caption": true,
+   "after": "L107.jpg"
+  },
+  {
+   "say": "Choose one moment a day to look at the market, for ten minutes, then close the app.",
+   "img": "L263.jpg"
+  },
+  {
+   "say": "Set price alerts, so the market calls you, and not the other way around.",
+   "img": "287_s0.jpg:flip"
+  },
+  {
+   "say": "Once a week, read why prices moved, from at least two serious sources.",
+   "img": "388_s0.jpg"
+  },
+  {
+   "say": "Once a month, check your security: passwords, codes, and where your coins are.",
+   "img": "381_s0.jpg"
+  },
+  {
+   "say": "Follow for part 427: why lithium became so important. Not financial advice.",
+   "img": "10_s6.jpg"
+  }
+ ],
+ "it": [
+  "Guardare il prezzo cinquanta volte al giorno non è studiare. È stress. Prova così.",
+  "Scegli un momento al giorno per guardare il mercato: dieci minuti, poi chiudi l'app.",
+  "Metti degli avvisi di prezzo: così è il mercato che chiama te, non il contrario.",
+  "Una volta a settimana leggi perché i prezzi si sono mossi, da almeno due fonti serie.",
+  "Una volta al mese controlla la sicurezza: password, codici e dove sono le tue monete.",
+  "Segui per la parte 427: perché il litio è diventato così importante. Non è un consiglio finanziario."
+ ]
+}

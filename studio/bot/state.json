@@ -1,16 +1,8 @@
 {
- "next_part": 426,
+ "next_part": 427,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "392": [
-   "10_s1",
-   "243_s0",
-   "L258",
-   "L326",
-   "L336",
-   "p320_s0"
-  ],
   "v001": [
    "61_s2",
    "L260",
@@ -316,6 +308,14 @@
    "355_s0",
    "L157",
    "L289"
+  ],
+  "426": [
+   "10_s6",
+   "287_s0",
+   "381_s0",
+   "388_s0",
+   "L107",
+   "L263"
   ]
  },
  "topics_done": [
@@ -353,7 +353,8 @@
   "why stablecoins matter for traders",
   "how to think like a long-term investor",
   "why liquidity matters more than hype",
-  "what happens when a bank fails"
+  "what happens when a bank fails",
+  "how to build a simple crypto routine"
  ],
  "made": [
   {
@@ -560,6 +561,11 @@
    "part": "425",
    "topic": "what happens when a bank fails",
    "date": "2026-12-24"
+  },
+  {
+   "part": "426",
+   "topic": "how to build a simple crypto routine",
+   "date": "2026-12-25"
   }
  ],
  "promo_angles_done": [
@@ -572,7 +578,6 @@
  ],
  "next_promo": 7,
  "order": [
-  "392",
   "v001",
   "393",
   "394",
@@ -611,6 +616,7 @@
   "423",
   "424",
   "v006",
-  "425"
+  "425",
+  "426"
  ]
 }

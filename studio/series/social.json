@@ -9255,6 +9255,26 @@
   "topic_it": "Come crearsi una semplice routine per le crypto",
   "next_it": "perché il litio è diventato così importante"
  },
+ "427": {
+  "part": 427,
+  "promo": false,
+  "hook_en": "The lightest metal on Earth is inside your phone, and it changed the whole car industry.",
+  "hook_it": "Il metallo più leggero del mondo è dentro il tuo telefono, e ha cambiato tutta l'industria dell'auto.",
+  "points_en": [
+   "Lithium batteries hold a lot of energy and weigh very little. That's why electric cars need them.",
+   "But opening a new mine takes years, while demand can grow in months.",
+   "So the price can shoot up, then crash when too much lithium arrives at once."
+  ],
+  "points_it": [
+   "Le batterie al litio contengono molta energia e pesano poco. Per questo servono alle auto elettriche.",
+   "Ma aprire una nuova miniera richiede anni, mentre la domanda può crescere in pochi mesi.",
+   "Così il prezzo può schizzare in alto e poi crollare, quando arriva troppo litio tutto insieme."
+  ],
+  "topic_en": "Why lithium became so important",
+  "next_en": "what on-chain data can tell you",
+  "topic_it": "Perché il litio è diventato così importante",
+  "next_it": "cosa ti dicono i dati on-chain"
+ },
  "v001": {
   "part": 1,
   "promo": true,

@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "The lightest metal on Earth is inside your phone, and it changed the whole car industry.",
+   "img": "intro",
+   "caption": true,
+   "after": "L348.jpg:flip"
+  },
+  {
+   "say": "Lithium batteries hold a lot of energy and weigh very little. That's why electric cars need them.",
+   "img": "L074.jpg"
+  },
+  {
+   "say": "But opening a new mine takes years, while demand can grow in months.",
+   "img": "L072.jpg"
+  },
+  {
+   "say": "So the price can shoot up, then crash when too much lithium arrives at once.",
+   "img": "L173.jpg:flip"
+  },
+  {
+   "say": "It's a useful lesson: an important material isn't always an easy investment.",
+   "img": "378_s0.jpg:flip"
+  },
+  {
+   "say": "Follow for part 428: what on-chain data can tell you. Not financial advice.",
+   "img": "L267.jpg:flip"
+  }
+ ],
+ "it": [
+  "Il metallo più leggero del mondo è dentro il tuo telefono, e ha cambiato tutta l'industria dell'auto.",
+  "Le batterie al litio contengono molta energia e pesano poco. Per questo servono alle auto elettriche.",
+  "Ma aprire una nuova miniera richiede anni, mentre la domanda può crescere in pochi mesi.",
+  "Così il prezzo può schizzare in alto e poi crollare, quando arriva troppo litio tutto insieme.",
+  "È una lezione utile: un materiale importante non è sempre un investimento facile.",
+  "Segui per la parte 428: cosa ti dicono i dati on-chain. Non è un consiglio finanziario."
+ ]
+}

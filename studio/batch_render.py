@@ -45,6 +45,25 @@ def lib_img(name_1jpg):
     return None
 
 
+def first_frame(k, series, lang="en"):
+    """Il PRIMO FOTOGRAMMA come nei video nuovi (autoreel.first_frame, 15/12/2026): l'argomento grande e
+    un'etichetta corta al posto di «PART N» + nome della serie. L'argomento è quello di series/social.json;
+    se manca (o è un video su VcriptoV) resta l'inizio di prima."""
+    if k.startswith("p"):
+        return {}
+    try:
+        with open(os.path.join(STUDIO, "series", "social.json"), encoding="utf-8") as f:
+            topic = (json.load(f).get(f"{int(k):03d}") or {}).get("topic_" + lang) or ""
+    except (OSError, ValueError):
+        topic = ""
+    topic = topic.split("?")[0].strip() + ("?" if "?" in topic else "")      # via la coda dopo la domanda
+    if not topic:
+        return {}
+    crypto = "CRYPTO" in series
+    badge = {"en": ("CRYPTO BASICS", "MONEY BASICS"), "it": ("CRYPTO: LE BASI", "SOLDI: LE BASI")}[lang]
+    return {"headline": topic, "badge": badge[0] if crypto else badge[1]}
+
+
 def spec_for(pl, k, it=None):
     """Spec del video `k`. Con `it` (traduzioni di plan_it.json) la copia in italiano:
     stesse immagini, testi e voce italiani."""
@@ -76,6 +95,7 @@ def spec_for(pl, k, it=None):
                 d["show"] = t["show"]
         spec.update(series=IT_SERIES.get(spec["series"], spec["series"]), part_label="PARTE",
                     voice=IT_VOICE, rate=IT_RATE)
+    spec.update(first_frame(k, r.get("series", "HOW TO INVEST IN CRYPTO"), "it" if it is not None else "en"))
     if HOOK:
         # NUOVO INIZIO: niente "How to invest in crypto. Part N." detto a voce (il titolo resta
         # scritto in alto): il lupo dice subito la prima frase, con i sottotitoli. Se la frase dura

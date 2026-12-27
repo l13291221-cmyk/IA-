@@ -9275,6 +9275,26 @@
   "topic_it": "Perché il litio è diventato così importante",
   "next_it": "cosa ti dicono i dati on-chain"
  },
+ "428": {
+  "part": 428,
+  "promo": false,
+  "hook_en": "Imagine a bank where everyone can see every transaction. That's how Bitcoin works.",
+  "hook_it": "Immagina una banca dove tutti possono vedere ogni movimento. Bitcoin funziona così.",
+  "points_en": [
+   "On-chain data shows how many coins move, when, and between which addresses.",
+   "If many coins travel to exchanges, some people may be getting ready to sell. May be.",
+   "Because an address has no name, the same move can have ten different explanations."
+  ],
+  "points_it": [
+   "I dati on-chain mostrano quante monete si muovono, quando, e tra quali indirizzi.",
+   "Se tante monete vanno verso gli exchange, forse qualcuno si prepara a vendere. Forse.",
+   "Perché un indirizzo non ha un nome, e lo stesso movimento può avere dieci spiegazioni diverse."
+  ],
+  "topic_en": "What on-chain data can tell you",
+  "next_en": "the power of starting early",
+  "topic_it": "Cosa ti dicono i dati on-chain",
+  "next_it": "la forza di iniziare presto"
+ },
  "v001": {
   "part": 1,
   "promo": true,

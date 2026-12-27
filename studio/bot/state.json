@@ -1,16 +1,8 @@
 {
- "next_part": 428,
+ "next_part": 429,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "393": [
-   "140_s2",
-   "144_s0",
-   "L111",
-   "L215",
-   "L250",
-   "L301"
-  ],
   "394": [
    "10_s4",
    "12_s4",
@@ -317,6 +309,14 @@
    "L173",
    "L267",
    "L348"
+  ],
+  "428": [
+   "382_s0",
+   "43_s5",
+   "L005",
+   "L088",
+   "L266",
+   "p170_s0"
   ]
  },
  "topics_done": [
@@ -356,7 +356,8 @@
   "why liquidity matters more than hype",
   "what happens when a bank fails",
   "how to build a simple crypto routine",
-  "why lithium became so important"
+  "why lithium became so important",
+  "what on-chain data can tell you"
  ],
  "made": [
   {
@@ -573,6 +574,11 @@
    "part": "427",
    "topic": "why lithium became so important",
    "date": "2026-12-26"
+  },
+  {
+   "part": "428",
+   "topic": "what on-chain data can tell you",
+   "date": "2026-12-27"
   }
  ],
  "promo_angles_done": [
@@ -585,7 +591,6 @@
  ],
  "next_promo": 7,
  "order": [
-  "393",
   "394",
   "395",
   "396",
@@ -624,6 +629,7 @@
   "v006",
   "425",
   "426",
-  "427"
+  "427",
+  "428"
  ]
 }

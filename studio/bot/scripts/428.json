@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "Imagine a bank where everyone can see every transaction. That's how Bitcoin works.",
+   "img": "intro",
+   "caption": true,
+   "after": "382_s0.jpg"
+  },
+  {
+   "say": "On-chain data shows how many coins move, when, and between which addresses.",
+   "img": "L088.jpg:flip"
+  },
+  {
+   "say": "If many coins travel to exchanges, some people may be getting ready to sell. May be.",
+   "img": "43_s5.jpg"
+  },
+  {
+   "say": "Because an address has no name, the same move can have ten different explanations.",
+   "img": "L005.jpg"
+  },
+  {
+   "say": "Use it as one clue among many. It tells you what happened, never what comes next.",
+   "img": "p170_s0.jpg"
+  },
+  {
+   "say": "Follow for part 429: the power of starting early. Not financial advice.",
+   "img": "L266.jpg"
+  }
+ ],
+ "it": [
+  "Immagina una banca dove tutti possono vedere ogni movimento. Bitcoin funziona così.",
+  "I dati on-chain mostrano quante monete si muovono, quando, e tra quali indirizzi.",
+  "Se tante monete vanno verso gli exchange, forse qualcuno si prepara a vendere. Forse.",
+  "Perché un indirizzo non ha un nome, e lo stesso movimento può avere dieci spiegazioni diverse.",
+  "Usalo come un indizio tra tanti. Ti dice cosa è successo, mai cosa succederà.",
+  "Segui per la parte 429: la forza di iniziare presto. Non è un consiglio finanziario."
+ ]
+}

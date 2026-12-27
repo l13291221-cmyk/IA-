@@ -4,9 +4,6 @@
 name: Rimonta reel (in parallelo)
 
 on:
-  push:                       # e una volta quando si cambia questo file: monta i gruppi scritti in «keys» qui sotto
-    branches: [main]
-    paths: [".github/workflows/rimonta.yml"]
   workflow_dispatch:
     inputs:
       chunks:
@@ -32,7 +29,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        keys: ${{ fromJSON(inputs.chunks || '["36,38", "39,41", "42,43", "44,45", "46,47", "48,49", "50,51", "52,53", "54,55", "56,57", "58,59", "60"]') }}
+        keys: ${{ fromJSON(inputs.chunks) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -53,8 +50,8 @@ jobs:
       - name: Monta il gruppo
         env:
           KEYS: ${{ matrix.keys }}
-          MAXSEC: ${{ inputs.maxsec || '35' }}
-          HOOK: ${{ inputs.hook || '1' }}
+          MAXSEC: ${{ inputs.maxsec }}
+          HOOK: ${{ inputs.hook }}
         run: python studio/batch_render.py
 
       - uses: actions/upload-artifact@v4

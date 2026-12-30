@@ -3,14 +3,6 @@
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "394": [
-   "10_s4",
-   "12_s4",
-   "43_s5",
-   "L088",
-   "L217",
-   "L251"
-  ],
   "395": [
    "09_s2",
    "12_s1",
@@ -317,6 +309,13 @@
    "L088",
    "L266",
    "p170_s0"
+  ],
+  "v007": [
+   "L006",
+   "L255",
+   "p030_s0",
+   "p120_s0",
+   "p340_s0"
   ]
  },
  "topics_done": [
@@ -579,6 +578,11 @@
    "part": "428",
    "topic": "what on-chain data can tell you",
    "date": "2026-12-27"
+  },
+  {
+   "part": "v007",
+   "topic": "VcriptoV: the dashboard",
+   "date": "2026-12-30"
   }
  ],
  "promo_angles_done": [
@@ -587,11 +591,11 @@
   "start for free",
   "the AI assistant",
   "tap a candle and see the news behind it",
-  "ceilings and floors on gold too"
+  "ceilings and floors on gold too",
+  "the dashboard"
  ],
- "next_promo": 7,
+ "next_promo": 8,
  "order": [
-  "394",
   "395",
   "396",
   "397",
@@ -630,6 +634,7 @@
   "425",
   "426",
   "427",
-  "428"
+  "428",
+  "v007"
  ]
 }

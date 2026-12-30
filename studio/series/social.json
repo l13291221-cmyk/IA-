@@ -9413,5 +9413,25 @@
   "next_en": null,
   "topic_it": "L'oro ha memoria. Alcuni prezzi l'hanno fermato più e più volte",
   "next_it": null
+ },
+ "v007": {
+  "part": 7,
+  "promo": true,
+  "hook_en": "Prices in one app, orders in another, balance in a third. Sound familiar?",
+  "hook_it": "I prezzi in un'app, gli ordini in un'altra, il saldo in una terza. Ti suona familiare?",
+  "points_en": [
+   "VcriptoV puts them on one screen, connected to your own exchange account.",
+   "You see your balance, the market at a glance, and your orders.",
+   "Your money never moves here. It stays on your exchange, where it already is."
+  ],
+  "points_it": [
+   "VcriptoV li mette in una sola schermata, collegata al tuo conto sull'exchange.",
+   "Vedi il saldo, il mercato a colpo d'occhio e i tuoi ordini.",
+   "I tuoi soldi non si spostano qui. Restano sul tuo exchange, dove sono già."
+  ],
+  "topic_en": "Prices in one app, orders in another, balance in a third",
+  "next_en": null,
+  "topic_it": "I prezzi in un'app, gli ordini in un'altra, il saldo in una terza",
+  "next_it": null
  }
 }

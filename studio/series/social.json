@@ -9295,6 +9295,26 @@
   "topic_it": "Cosa ti dicono i dati on-chain",
   "next_it": "la forza di iniziare presto"
  },
+ "429": {
+  "part": 429,
+  "promo": false,
+  "hook_en": "In investing, the strongest tool isn't talent or luck. It's time.",
+  "hook_it": "Quando si investe, lo strumento più forte non è il talento o la fortuna. È il tempo.",
+  "points_en": [
+   "If your money earns something, and you leave it there, next year that gain can earn too.",
+   "It's a snowball. Boring at the start, and much bigger after many years.",
+   "Returns are never certain, and some years are negative. Time just gives you more chances to recover."
+  ],
+  "points_it": [
+   "Se i tuoi soldi rendono qualcosa e li lasci lì, l'anno dopo anche quel guadagno può rendere.",
+   "È una palla di neve. Noiosa all'inizio, molto più grande dopo tanti anni.",
+   "I rendimenti non sono mai sicuri, e alcuni anni sono negativi. Il tempo ti dà solo più occasioni per recuperare."
+  ],
+  "topic_en": "The power of starting early",
+  "next_en": "why you should test small before sending big",
+  "topic_it": "La forza di iniziare presto",
+  "next_it": "perché provare con poco prima di inviare tanto"
+ },
  "v001": {
   "part": 1,
   "promo": true,

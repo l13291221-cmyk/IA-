@@ -1,16 +1,8 @@
 {
- "next_part": 429,
+ "next_part": 430,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "395": [
-   "09_s2",
-   "12_s1",
-   "12_s6",
-   "L161",
-   "L168",
-   "L346"
-  ],
   "396": [
    "03_s3",
    "155_s0",
@@ -316,6 +308,14 @@
    "p030_s0",
    "p120_s0",
    "p340_s0"
+  ],
+  "429": [
+   "06_s5",
+   "318_s0",
+   "44_s5",
+   "L203",
+   "L218",
+   "p370_s0"
   ]
  },
  "topics_done": [
@@ -356,7 +356,8 @@
   "what happens when a bank fails",
   "how to build a simple crypto routine",
   "why lithium became so important",
-  "what on-chain data can tell you"
+  "what on-chain data can tell you",
+  "the power of starting early"
  ],
  "made": [
   {
@@ -583,6 +584,11 @@
    "part": "v007",
    "topic": "VcriptoV: the dashboard",
    "date": "2026-12-30"
+  },
+  {
+   "part": "429",
+   "topic": "the power of starting early",
+   "date": "2026-12-31"
   }
  ],
  "promo_angles_done": [
@@ -596,7 +602,6 @@
  ],
  "next_promo": 8,
  "order": [
-  "395",
   "396",
   "397",
   "398",
@@ -635,6 +640,7 @@
   "426",
   "427",
   "428",
-  "v007"
+  "v007",
+  "429"
  ]
 }

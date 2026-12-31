@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "In investing, the strongest tool isn't talent or luck. It's time.",
+   "img": "intro",
+   "caption": true,
+   "after": "318_s0.jpg:flip"
+  },
+  {
+   "say": "If your money earns something, and you leave it there, next year that gain can earn too.",
+   "img": "L203.jpg"
+  },
+  {
+   "say": "It's a snowball. Boring at the start, and much bigger after many years.",
+   "img": "06_s5.jpg"
+  },
+  {
+   "say": "Returns are never certain, and some years are negative. Time just gives you more chances to recover.",
+   "img": "L218.jpg"
+  },
+  {
+   "say": "And you can start with the safest investment of all: learning how it works.",
+   "img": "p370_s0.jpg:flip"
+  },
+  {
+   "say": "Follow for part 430: why you should test small before sending big. Not financial advice.",
+   "img": "44_s5.jpg"
+  }
+ ],
+ "it": [
+  "Quando si investe, lo strumento più forte non è il talento o la fortuna. È il tempo.",
+  "Se i tuoi soldi rendono qualcosa e li lasci lì, l'anno dopo anche quel guadagno può rendere.",
+  "È una palla di neve. Noiosa all'inizio, molto più grande dopo tanti anni.",
+  "I rendimenti non sono mai sicuri, e alcuni anni sono negativi. Il tempo ti dà solo più occasioni per recuperare.",
+  "E puoi cominciare dall'investimento più sicuro di tutti: imparare come funziona.",
+  "Segui per la parte 430: perché provare con poco prima di inviare tanto. Non è un consiglio finanziario."
+ ]
+}

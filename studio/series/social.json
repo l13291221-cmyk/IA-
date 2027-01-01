@@ -9315,6 +9315,26 @@
   "topic_it": "La forza di iniziare presto",
   "next_it": "perché provare con poco prima di inviare tanto"
  },
+ "430": {
+  "part": 430,
+  "promo": false,
+  "hook_en": "One wrong letter in a crypto address, and your money can be gone forever.",
+  "hook_it": "Una lettera sbagliata in un indirizzo crypto, e i tuoi soldi possono sparire per sempre.",
+  "points_en": [
+   "There's no bank to call, and no undo button.",
+   "So before a big transfer, send a tiny amount and wait until it arrives.",
+   "Check the network too. The right address on the wrong network can still lose your coins."
+  ],
+  "points_it": [
+   "Non c'è una banca da chiamare, e non c'è il tasto annulla.",
+   "Quindi, prima di un invio grande, manda una cifra minuscola e aspetta che arrivi.",
+   "Controlla anche la rete. L'indirizzo giusto sulla rete sbagliata può comunque farti perdere le monete."
+  ],
+  "topic_en": "Why you should test small before sending big",
+  "next_en": "how wars and crises move markets",
+  "topic_it": "Perché provare con poco prima di inviare tanto",
+  "next_it": "come guerre e crisi muovono i mercati"
+ },
  "v001": {
   "part": 1,
   "promo": true,

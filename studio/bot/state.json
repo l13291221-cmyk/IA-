@@ -1,16 +1,8 @@
 {
- "next_part": 430,
+ "next_part": 431,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "396": [
-   "03_s3",
-   "155_s0",
-   "25_s0",
-   "321_s0",
-   "L002",
-   "L261"
-  ],
   "397": [
    "L064",
    "L112",
@@ -316,6 +308,14 @@
    "L203",
    "L218",
    "p370_s0"
+  ],
+  "430": [
+   "341_s0",
+   "57_s2",
+   "L198",
+   "L210",
+   "L369",
+   "p260_s0"
   ]
  },
  "topics_done": [
@@ -357,7 +357,8 @@
   "how to build a simple crypto routine",
   "why lithium became so important",
   "what on-chain data can tell you",
-  "the power of starting early"
+  "the power of starting early",
+  "why you should test small before sending big"
  ],
  "made": [
   {
@@ -589,6 +590,11 @@
    "part": "429",
    "topic": "the power of starting early",
    "date": "2026-12-31"
+  },
+  {
+   "part": "430",
+   "topic": "why you should test small before sending big",
+   "date": "2027-01-01"
   }
  ],
  "promo_angles_done": [
@@ -602,7 +608,6 @@
  ],
  "next_promo": 8,
  "order": [
-  "396",
   "397",
   "398",
   "399",
@@ -641,6 +646,7 @@
   "427",
   "428",
   "v007",
-  "429"
+  "429",
+  "430"
  ]
 }

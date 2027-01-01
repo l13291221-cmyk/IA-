@@ -1,0 +1,38 @@
+{
+ "en": [
+  {
+   "say": "One wrong letter in a crypto address, and your money can be gone forever.",
+   "img": "intro",
+   "caption": true,
+   "after": "341_s0.jpg"
+  },
+  {
+   "say": "There's no bank to call, and no undo button.",
+   "img": "57_s2.jpg"
+  },
+  {
+   "say": "So before a big transfer, send a tiny amount and wait until it arrives.",
+   "img": "L210.jpg"
+  },
+  {
+   "say": "Check the network too. The right address on the wrong network can still lose your coins.",
+   "img": "L198.jpg"
+  },
+  {
+   "say": "Yes, you pay the fee twice. It's the cheapest insurance in crypto.",
+   "img": "p260_s0.jpg:flip"
+  },
+  {
+   "say": "Follow for part 431: how wars and crises move markets. Not financial advice.",
+   "img": "L369.jpg:flip"
+  }
+ ],
+ "it": [
+  "Una lettera sbagliata in un indirizzo crypto, e i tuoi soldi possono sparire per sempre.",
+  "Non c'è una banca da chiamare, e non c'è il tasto annulla.",
+  "Quindi, prima di un invio grande, manda una cifra minuscola e aspetta che arrivi.",
+  "Controlla anche la rete. L'indirizzo giusto sulla rete sbagliata può comunque farti perdere le monete.",
+  "Sì, paghi la commissione due volte. È l'assicurazione più economica delle crypto.",
+  "Segui per la parte 431: come guerre e crisi muovono i mercati. Non è un consiglio finanziario."
+ ]
+}

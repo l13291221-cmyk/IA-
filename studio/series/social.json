@@ -9335,6 +9335,26 @@
   "topic_it": "Perché provare con poco prima di inviare tanto",
   "next_it": "come guerre e crisi muovono i mercati"
  },
+ "431": {
+  "part": 431,
+  "promo": false,
+  "hook_en": "When bad news breaks, markets move before most people finish reading the headline.",
+  "hook_it": "Quando arriva una brutta notizia, i mercati si muovono prima che la gente finisca di leggere il titolo.",
+  "points_en": [
+   "Investors hate one thing more than bad news: not knowing what happens next.",
+   "Many move toward things they see as safer, like gold or government bonds.",
+   "If the crisis threatens supply, oil and gas can jump very fast."
+  ],
+  "points_it": [
+   "Chi investe odia una cosa più delle brutte notizie: non sapere cosa succederà.",
+   "Molti si spostano su ciò che ritengono più sicuro, come l'oro o i titoli di Stato.",
+   "Se la crisi minaccia le forniture, petrolio e gas possono salire molto in fretta."
+  ],
+  "topic_en": "How wars and crises move markets",
+  "next_en": "what makes a strong crypto community",
+  "topic_it": "Come guerre e crisi muovono i mercati",
+  "next_it": "cosa rende forte una comunità crypto"
+ },
  "v001": {
   "part": 1,
   "promo": true,

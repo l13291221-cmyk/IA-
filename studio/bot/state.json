@@ -1,16 +1,8 @@
 {
- "next_part": 431,
+ "next_part": 432,
  "paused": false,
  "cycle_start": "2026-10-07",
  "usage": {
-  "397": [
-   "L064",
-   "L112",
-   "L120",
-   "L264",
-   "L327",
-   "L337"
-  ],
   "398": [
    "01_s7",
    "07_s6",
@@ -316,6 +308,14 @@
    "L210",
    "L369",
    "p260_s0"
+  ],
+  "431": [
+   "233_s0",
+   "365_s0",
+   "L013",
+   "L056",
+   "L081",
+   "L265"
   ]
  },
  "topics_done": [
@@ -358,7 +358,8 @@
   "why lithium became so important",
   "what on-chain data can tell you",
   "the power of starting early",
-  "why you should test small before sending big"
+  "why you should test small before sending big",
+  "how wars and crises move markets"
  ],
  "made": [
   {
@@ -595,6 +596,11 @@
    "part": "430",
    "topic": "why you should test small before sending big",
    "date": "2027-01-01"
+  },
+  {
+   "part": "431",
+   "topic": "how wars and crises move markets",
+   "date": "2027-01-02"
   }
  ],
  "promo_angles_done": [
@@ -608,7 +614,6 @@
  ],
  "next_promo": 8,
  "order": [
-  "397",
   "398",
   "399",
   "400",
@@ -647,6 +652,7 @@
   "428",
   "v007",
   "429",
-  "430"
+  "430",
+  "431"
  ]
 }
